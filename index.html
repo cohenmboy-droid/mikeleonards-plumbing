@@ -56,7 +56,17 @@
   .hero{border-bottom:1px solid var(--line);background:
     linear-gradient(90deg,var(--bg) 0%,var(--bg) 40%,rgba(11,11,12,.85) 65%,rgba(11,11,12,.65) 100%),
     url("https://le-cdn.hibuwebsites.com/e762568ec1214bc682f8342cfbb11675/dms3rep/multi/opt/mike-leonards-plumbing-and-drain-cleaning-hero-home-01-1920w.jpg") right center/cover no-repeat}
-  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding-top:76px;padding-bottom:84px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:stretch;padding-top:76px;padding-bottom:84px}
+  /* Left column lines up with the call back card: top with its title, bottom with its edge */
+  .hero-copy{display:flex;flex-direction:column;align-items:flex-start;padding-top:31px}
+  .hero-copy .label{margin-top:0}
+  .hero-copy h1{margin-top:12px}
+  .hero-facts{list-style:none;margin-top:auto;width:100%;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line2);border-radius:12px;background:rgba(23,23,26,.85)}
+  .hero-facts li{padding:18px 16px;border-right:1px solid var(--line2)}
+  .hero-facts li:last-child{border-right:0}
+  .hero-facts b{display:block;font-size:20px;font-weight:800}
+  .hero-facts span{font-size:13px;color:var(--muted)}
+  .hero .rating{margin-bottom:28px}
   .label{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
   .hero h1{font-size:clamp(38px,4.8vw,58px);font-weight:800;margin:14px 0 18px}
   .hero p{font-size:19px;color:#d4d4d8;max-width:540px}
@@ -234,6 +244,10 @@
     .head-cta{display:none}
     .hero{background:linear-gradient(rgba(11,11,12,.88),rgba(11,11,12,.95)),url("https://le-cdn.hibuwebsites.com/e762568ec1214bc682f8342cfbb11675/dms3rep/multi/opt/mike-leonards-plumbing-and-drain-cleaning-hero-home-01-1920w.jpg") center/cover}
     .hero .wrap{padding-top:44px;padding-bottom:52px}
+    .hero-copy{padding-top:0}
+    .hero-facts{grid-template-columns:1fr 1fr}
+    .hero-facts li:nth-child(2){border-right:0}
+    .hero-facts li:nth-child(-n+2){border-bottom:1px solid var(--line2)}
     .hero .btns .btn{width:100%}
     .services,.process,.checks,.info,.fcols,.two{grid-template-columns:1fr}
     .trust ul{grid-template-columns:1fr 1fr}
@@ -300,7 +314,7 @@
   <!-- HERO -->
   <div class="hero" id="top">
     <div class="wrap">
-      <div>
+      <div class="hero-copy">
         <span class="label">Hershey, PA · Since 1992 · Calls answered all day, every day</span>
         <h1>Plumbing &amp; drain cleaning you can count on.</h1>
         <p>Family-owned and serving Hershey, Hummelstown, Palmyra and the Greater Harrisburg area. Licensed, insured, and backed by a 2-year parts and labor warranty.</p>
@@ -312,6 +326,12 @@
           <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
           <span><b>5.0 on Google</b> · 368 reviews</span>
         </a>
+        <ul class="hero-facts">
+          <li><b>Since 1992</b><span>Family-owned</span></li>
+          <li><b>2 Years</b><span>Parts &amp; labor warranty</span></li>
+          <li><b>Same Day</b><span>Service available</span></li>
+          <li><b>All Day</b><span>Calls answered</span></li>
+        </ul>
       </div>
 
       <!-- CALL BACK FORM: to change where requests go, replace the email in action="..." -->
