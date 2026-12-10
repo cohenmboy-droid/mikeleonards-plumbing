@@ -165,6 +165,15 @@
   .rev .stars svg{width:18px;height:18px}
   .rev blockquote{font-size:16px;color:var(--text);flex:1}
   .rev cite{margin-top:16px;font-style:normal;font-weight:700;font-size:15px;color:var(--muted)}
+  .follow{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:22px;padding:20px 24px;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:var(--shadow)}
+  .follow b{display:block;font-size:18px}
+  .follow span{color:var(--muted);font-size:15px}
+  .follow-btns{display:flex;flex-wrap:wrap;gap:10px}
+  .soc{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 18px;border-radius:8px;color:#fff;font:600 15px/1 Inter,sans-serif;text-decoration:none;transition:filter .15s}
+  .soc:hover{filter:brightness(1.1)}
+  .soc svg{width:18px;height:18px;fill:#fff}
+  .soc.fb{background:#1877f2}
+  .soc.ig{background:linear-gradient(45deg,#f58529,#dd2a7b 50%,#8134af)}
   .rev-note{margin-top:18px;font-size:14px;color:var(--dim)}
 
   /* Core values */
@@ -288,6 +297,7 @@
     .hero .btns .btn{width:100%}
     .services,.services.three,.process,.checks,.info,.fcols,.two,.reviews,.values{grid-template-columns:1fr}
     .rev-actions,.rev-actions .btn{width:100%}
+    .follow-btns,.follow-btns .soc{flex:1;justify-content:center}
     .trust ul{grid-template-columns:1fr 1fr}
     .trust li{justify-content:flex-start}
     .card{padding:22px}
@@ -447,6 +457,7 @@
           <a class="btn btn-blue" href="tel:+17175334499"><svg aria-hidden="true"><use href="#phone"/></svg>Call Now</a>
           <a class="btn btn-line" href="index.html#callback">Request Call Back</a>
         </div>
+        <div class="box"><h4>Follow us</h4><div class="follow-btns"><a class="soc fb" href="https://www.facebook.com/116205995069353" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fb"/></svg>Facebook</a><a class="soc ig" href="https://www.instagram.com/mikeleonardsplumbing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ig"/></svg>Instagram</a></div></div>
         <div class="box"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="community-involvement.html">Community Involvement</a></li><li><a href="blog.html">Blog</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="index.html#reviews">Reviews</a></li><li><a href="index.html#careers">Careers</a></li></ul></div>
       </aside>
     </div>
