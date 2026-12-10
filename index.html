@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plumber Hershey, PA | Rutherford, PA | Mike Leonard's Plumbing &amp; Drain Cleaning</title>
+<meta name="description" content="Family-owned plumbing and drain cleaning serving Hershey, Hummelstown, Palmyra and Greater Harrisburg, PA since 1992. Call (717) 533-4499.">
+<style>
+  :root{
+    --navy:#0d2847; --blue:#1559ab; --blue-light:#e9f1fb;
+    --red:#c42020; --green:#1f7a3a;
+    --ink:#16202c; --gray:#4a5565; --line:#d5dde8; --bg:#f3f6fa;
+    --fs:19px;
+  }
+  html.big{--fs:23px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;font-size:var(--fs)}
+  body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.7;background:#fff}
+  img{max-width:100%;display:block}
+  a{color:var(--blue)}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{color:var(--navy);line-height:1.25}
+  h2{font-size:2rem;margin-bottom:.4rem}
+  h3{font-size:1.2rem}
+  .intro{color:var(--gray);font-size:1.05rem;margin-bottom:1.8rem;max-width:760px}
+
+  .skip{position:absolute;left:-999px;top:0;background:#fff;padding:12px 18px;z-index:100;font-weight:700}
+  .skip:focus{left:12px;top:12px}
+  :focus-visible{outline:4px solid #f5b301;outline-offset:3px}
+
+  /* ---------- Buttons: big, labelled, obvious ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:60px;padding:.75em 1.5em;
+    font:inherit;font-size:1.05rem;font-weight:700;text-decoration:none;border-radius:12px;border:3px solid transparent;cursor:pointer;
+    transition:background .15s,box-shadow .15s,transform .15s}
+  .btn svg{width:1.25em;height:1.25em;flex:none}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-call{background:var(--red);color:#fff;box-shadow:0 4px 0 #8f1414}
+  .btn-call:hover{background:#ad1a1a}
+  .btn-main{background:var(--blue);color:#fff;box-shadow:0 4px 0 #0d3d78}
+  .btn-main:hover{background:#114a90}
+  .btn-plain{background:#fff;color:var(--blue);border-color:var(--blue)}
+  .btn-plain:hover{background:var(--blue-light)}
+  .btn-white{background:#fff;color:var(--navy);box-shadow:0 4px 0 #b8c4d4}
+  .btn-full{width:100%}
+
+  /* ---------- Header ---------- */
+  .top{background:var(--navy);color:#fff;font-size:.85rem}
+  .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .text-size{display:flex;align-items:center;gap:8px}
+  .text-size button{font:inherit;font-weight:700;background:#fff;color:var(--navy);border:0;border-radius:8px;padding:4px 12px;cursor:pointer;min-height:36px}
+  .text-size button[aria-pressed="true"]{background:#f5b301}
+
+  header{background:#fff;border-bottom:1px solid var(--line)}
+  .head{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  .logo img{height:70px;width:auto}
+  .head-call{text-align:right}
+  .head-call small{display:block;color:var(--gray);font-size:.8rem;font-weight:600}
+
+  .mainnav{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+  .mainnav ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center}
+  .mainnav a{display:block;padding:16px 22px;font-weight:700;color:var(--navy);text-decoration:none;font-size:1rem}
+  .mainnav a:hover{background:#fff;color:var(--blue);text-decoration:underline}
+
+  /* ---------- Hero ---------- */
+  .hero{background:linear-gradient(rgba(13,40,71,.88),rgba(13,40,71,.88)),
+    url("https://le-cdn.hibuwebsites.com/e762568ec1214bc682f8342cfbb11675/dms3rep/multi/opt/mike-leonards-plumbing-and-drain-cleaning-hero-home-01-1920w.jpg") center/cover;color:#fff;padding:64px 0}
+  .hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+  .hero h1{color:#fff;font-size:2.6rem;margin-bottom:.4rem}
+  .hero p{font-size:1.15rem;color:#e3ebf5;margin-bottom:1.2rem}
+  .hero-points{list-style:none;margin-bottom:1.5rem}
+  .hero-points li{display:flex;align-items:center;gap:.6em;font-weight:600;margin-bottom:.3rem}
+  .hero-points svg{width:1.3em;height:1.3em;color:#6ee59a;flex:none}
+  .hero-box{background:#fff;color:var(--ink);border-radius:16px;padding:28px}
+  .hero-box h2{font-size:1.4rem;margin-bottom:.2rem}
+  .hero-box p{color:var(--gray);font-size:.95rem;margin-bottom:1rem}
+  .hero-box .btn{margin-bottom:12px}
+  .hours-mini{border-top:1px solid var(--line);padding-top:12px;font-size:.9rem;color:var(--gray)}
+  .hours-mini b{color:var(--ink)}
+  .hero-grid{align-items:start}
+  .cb-form label,.cb-form legend{display:block;font-weight:700;color:var(--navy);font-size:.95rem;margin:12px 0 4px}
+  .cb-form .req{color:var(--red);font-weight:600;font-size:.8rem}
+  .cb-form .opt{color:var(--gray);font-weight:500;font-size:.8rem}
+  .cb-form input[type=text],.cb-form input[type=tel],.cb-form input[type=email],.cb-form select,.cb-form textarea{
+    width:100%;font:inherit;font-size:1rem;padding:12px 14px;min-height:54px;border:2px solid #9aa8ba;border-radius:10px;background:#fff;color:var(--ink)}
+  .cb-form input:focus,.cb-form select:focus,.cb-form textarea:focus{border-color:var(--blue);outline:3px solid #bcd6f5}
+  .cb-form fieldset{border:0}
+  .cb-form .choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .cb-form .choice{display:flex!important;align-items:center;gap:10px;margin:0!important;border:2px solid #9aa8ba;border-radius:10px;padding:12px 14px;cursor:pointer;min-height:54px}
+  .cb-form .choice:has(input:checked){border-color:var(--blue);background:var(--blue-light)}
+  .cb-form .choice input{width:22px;height:22px;accent-color:var(--blue)}
+  .cb-form button{margin-top:18px}
+  .form-status{font-weight:700;margin-top:10px}
+  .form-status.ok{color:var(--green)}
+  .form-status.err{color:var(--red)}
+
+  /* ---------- Sections ---------- */
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  section.alt{background:var(--bg)}
+
+  /* Services, organised as two clear groups of rows */
+  .group{background:#fff;border:2px solid var(--line);border-radius:16px;margin-bottom:28px;overflow:hidden}
+  .group-title{display:flex;align-items:center;gap:.6em;background:var(--navy);color:#fff;padding:16px 24px;font-size:1.2rem;font-weight:700}
+  .group-title svg{width:1.4em;height:1.4em}
+  .row{display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:center;padding:20px 24px;border-top:1px solid var(--line)}
+  .row:first-of-type{border-top:0}
+  .row .ico{width:56px;height:56px;border-radius:12px;background:var(--blue-light);color:var(--blue);display:grid;place-items:center}
+  .row .ico svg{width:30px;height:30px}
+  .row.urgent .ico{background:#fde8e8;color:var(--red)}
+  .row p{color:var(--gray);font-size:.95rem}
+  .row .btn{min-width:180px}
+
+  /* Why us */
+  .checks{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .checks li{display:flex;align-items:center;gap:.7em;background:#fff;border:2px solid var(--line);border-radius:12px;padding:18px;font-weight:700;color:var(--navy)}
+  .checks svg{width:1.6em;height:1.6em;color:var(--green);flex:none}
+  .note{margin-top:24px;background:#fff8e6;border-left:6px solid #f5b301;padding:18px 22px;border-radius:8px}
+
+  /* About */
+  .two{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:start}
+  .two p{margin-bottom:1rem}
+  .about-links{display:grid;gap:12px}
+  .facts{background:#fff;border:2px solid var(--line);border-radius:16px;padding:24px;margin-bottom:16px}
+  .facts dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px}
+  .facts dt{font-weight:700;color:var(--navy)}
+
+  /* FAQ */
+  details{border:2px solid var(--line);border-radius:12px;margin-bottom:14px;background:#fff}
+  details[open]{border-color:var(--blue)}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;font-weight:700;color:var(--navy);font-size:1.05rem;min-height:60px}
+  summary::-webkit-details-marker{display:none}
+  summary .sign{flex:none;font-size:.85rem;font-weight:700;color:var(--blue);border:2px solid var(--blue);border-radius:8px;padding:2px 10px}
+  summary .sign::after{content:"Open"}
+  details[open] summary .sign::after{content:"Close"}
+  details .answer{padding:0 22px 22px}
+  details .answer p+p{margin-top:.8rem}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .panel{background:#fff;border:2px solid var(--line);border-radius:16px;padding:26px}
+  .panel h3{margin-bottom:.6rem}
+  .panel ul{list-style:none}
+  .panel .big-phone{display:block;font-size:1.6rem;font-weight:800;color:var(--navy);text-decoration:none;margin-bottom:12px}
+  .panel .btn{margin-top:10px}
+  .hours-table{width:100%;border-collapse:collapse}
+  .hours-table td{padding:8px 0;border-bottom:1px solid var(--line)}
+  .hours-table td:last-child{text-align:right;font-weight:600}
+  .badge{display:inline-block;margin-top:14px;background:#fde8e8;color:var(--red);font-weight:700;padding:6px 12px;border-radius:8px;font-size:.9rem}
+
+  /* Footer */
+  footer{background:var(--navy);color:#d8e2ee;padding:52px 0 24px;font-size:.92rem}
+  footer a{color:#fff}
+  .foot{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+  footer h4{color:#fff;font-size:1rem;margin-bottom:.6rem;border-bottom:2px solid rgba(255,255,255,.2);padding-bottom:6px}
+  footer ul{list-style:none}
+  footer li{margin-bottom:.45rem}
+  .social{display:flex;gap:12px;margin-top:14px}
+  .social a{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);padding:8px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+  .social svg{width:20px;height:20px;fill:#fff}
+  .legal{margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.82rem}
+  .legal ul{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:8px}
+
+  .callbar{display:none}
+
+  @media (max-width:900px){
+    .hero-grid,.two{grid-template-columns:1fr}
+    .checks,.contact-grid,.foot{grid-template-columns:1fr 1fr}
+    .row{grid-template-columns:48px 1fr}
+    .row .ico{width:48px;height:48px}
+    .row .btn{grid-column:1 / -1;width:100%}
+    .head-call{display:none}
+    .callbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;padding:10px 12px;border-top:2px solid var(--line)}
+    body{padding-bottom:84px}
+  }
+  @media (max-width:600px){
+    .checks,.contact-grid,.foot{grid-template-columns:1fr}
+    .hero h1{font-size:2rem}
+    h2{font-size:1.6rem}
+    .logo img{height:54px}
+    .mainnav a{padding:12px 14px;font-size:.92rem}
+    .hero .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-callback" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5M12 7v5l3 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm-1 1 9 7 9-7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="m7 12.5 3.2 3.2L17 9"/></symbol>
+  <symbol id="i-siren" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 18v-6a5 5 0 0 1 10 0v6M5 21h14v-3H5zM12 3v1M4.2 6.2l.7.7M19.8 6.2l-.7.7M2 12h1M21 12h1"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.6-2.6a4 4 0 0 0-5-5L2 10l8-8z"/></symbol>
+  <symbol id="i-drain" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 8v8M8 12h8M9 9l6 6M15 9l-6 6"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 10l5-3v10l-5-3M3 7h12v10H3z"/></symbol>
+  <symbol id="i-jet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h9M12 8v8M12 12h3M17 9l4-2M17 12h4M17 15l4 2"/></symbol>
+  <symbol id="i-heater" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3h12v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM12 9c-1.5 1.5-2 2.5-2 3.5a2 2 0 0 0 4 0c0-1-.5-2-2-3.5zM6 6h12"/></symbol>
+  <symbol id="i-well" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 9h18L12 3zM6 9v6M18 9v6M4 15h16v6H4zM12 9v4"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12zM9 15a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="i-valve" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 14h6M16 14h6M8 10h8v8H8zM12 10V5M9 5h6"/></symbol>
+  <symbol id="i-bath" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM6 12V5a2 2 0 0 1 4 0M7 20l-1 2M17 20l1 2"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></symbol>
+</svg>
+
+<div class="top">
+  <div class="wrap">
+    <span>Serving Hershey, Hummelstown, Palmyra &amp; Greater Harrisburg, PA</span>
+    <div class="text-size" role="group" aria-label="Text size">
+      <span>Text size:</span>
+      <button type="button" data-size="normal" aria-pressed="true">A</button>
+      <button type="button" data-size="big" aria-pressed="false" style="font-size:1.2em">A+</button>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="https://www.mikeleonardsplumbing.com/">
+      <img src="https://le-cdn.hibuwebsites.com/e762568ec1214bc682f8342cfbb11675/dms3rep/multi/opt/mike-leonards-plumbing-and-drain-cleaning-logo-02-426w.png" alt="Mike Leonard's Plumbing &amp; Drain Cleaning, home page">
+    </a>
+    <div class="head-call">
+      <a class="btn btn-call" href="tel:+17175334499"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (717) 533-4499</a>
+      <small>Mon–Fri 7am–5pm · Emergency service available</small>
+    </div>
+  </div>
+</header>
+
+<nav class="mainnav" aria-label="Page sections">
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#faq">Questions</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+
+  <!-- 1. HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Professional Plumber in Hershey, PA</h1>
+        <p>Family-owned since 1992. Great service with a great warranty.</p>
+        <ul class="hero-points">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Emergency Service</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Fully Licensed and Insured</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>2-Year Parts and Labor Warranty</li>
+        </ul>
+        <a class="btn btn-call" href="tel:+17175334499"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (717) 533-4499</a>
+      </div>
+      <div class="hero-box" id="callback">
+        <h2>Request a Call Back</h2>
+        <p>Fill this in and we'll call you. (Mon–Fri, 7am–5pm)</p>
+        <!-- ===== FORM EMAIL: to change where requests go, replace the email address in the action below ===== -->
+        <form class="cb-form" action="https://formsubmit.co/cohenmboy@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New call back request from the website">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+          <label for="f-name">Your name <span class="req">(required)</span></label>
+          <input id="f-name" name="Name" type="text" autocomplete="name" required>
+
+          <label for="f-phone">Phone number <span class="req">(required)</span></label>
+          <input id="f-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" required>
+
+          <label for="f-email">Email <span class="opt">(optional)</span></label>
+          <input id="f-email" name="email" type="email" autocomplete="email">
+
+          <fieldset>
+            <legend>Are you a new or existing customer? <span class="req">(required)</span></legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="Customer" value="New customer" required> New</label>
+              <label class="choice"><input type="radio" name="Customer" value="Existing customer"> Existing</label>
+            </div>
+          </fieldset>
+
+          <label for="f-service">What do you need help with? <span class="req">(required)</span></label>
+          <select id="f-service" name="Service" required>
+            <option value="">Choose one…</option>
+            <option>Emergency Plumbing</option>
+            <option>Water Heaters</option>
+            <option>Water Heater Replacement</option>
+            <option>Tankless Water Heaters</option>
+            <option>Well Systems</option>
+            <option>Water Treatment for Public Systems</option>
+            <option>Water Treatment for Well Water</option>
+            <option>Backflow Testing</option>
+            <option>Drain Cleaning</option>
+            <option>Sewer Camera Inspections</option>
+            <option>Hydro Jetting</option>
+            <option>Bathroom Remodeling</option>
+            <option>Something else</option>
+          </select>
+
+          <label for="f-msg">Tell us about the problem <span class="opt">(optional)</span></label>
+          <textarea id="f-msg" name="Message" rows="3"></textarea>
+
+          <button class="btn btn-main btn-full" type="submit"><svg aria-hidden="true"><use href="#i-mail"/></svg>Send My Request</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="hours-mini"><b>Plumbing emergency?</b> Don't wait. <a href="tel:+17175334499"><b>Call (717) 533-4499</b></a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. SERVICES -->
+  <section id="services" class="alt">
+    <div class="wrap">
+      <h2>Our Services</h2>
+      <p class="intro">Find the service you need below and press the button to learn more.</p>
+
+      <div class="group">
+        <div class="group-title"><svg aria-hidden="true"><use href="#i-wrench"/></svg>Plumbing Services</div>
+        <div class="row urgent">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-siren"/></svg></div>
+          <div><h3>Emergency Plumbing</h3><p>Burst pipes, bad leaks, back-ups, or no water. We respond quickly to limit damage.</p></div>
+          <a class="btn btn-call" href="https://www.mikeleonardsplumbing.com/emergency-plumbing-services">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-heater"/></svg></div>
+          <div><h3>Water Heaters</h3><p>Installation, repair, and maintenance for tank and tankless water heaters.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/water-heaters">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-heater"/></svg></div>
+          <div><h3>Water Heater Replacement</h3><p>Full replacement when your water heater reaches the end of its life.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/water-heater-replacement">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-heater"/></svg></div>
+          <div><h3>Tankless Water Heaters</h3><p>Energy-efficient, on-demand hot water for your home.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/tankless-water-heaters">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-well"/></svg></div>
+          <div><h3>Well Systems</h3><p>Installation, maintenance, and repair for all types of pumps and well tanks.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/well-systems">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-drop"/></svg></div>
+          <div><h3>Water Treatment for Public Systems</h3><p>Cleaner, safer, better-tasting water from your public supply.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/water-treatment-for-public-systems">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-drop"/></svg></div>
+          <div><h3>Water Treatment for Well Water</h3><p>Treatment systems that make your private well water safe and clean.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/water-treatment-for-well-water">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-valve"/></svg></div>
+          <div><h3>Backflow Testing</h3><p>We install, test, and repair backflow assemblies as your water provider requires.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/backflow-testing">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-bath"/></svg></div>
+          <div><h3>Bathroom Remodeling</h3><p>Tubs, toilets, vanities, showers, sinks, and more. No job too big or small.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/bathroom-remodeling">Learn More</a>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="group-title"><svg aria-hidden="true"><use href="#i-drain"/></svg>Drain Services</div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-drain"/></svg></div>
+          <div><h3>Drain Cleaning</h3><p>Clears clogs and blockages so your drains flow freely again.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/drain-cleaning">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-camera"/></svg></div>
+          <div><h3>Sewer Camera Inspections</h3><p>A camera look inside your sewer line to find the exact problem.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/sewer-camera-inspections">Learn More</a>
+        </div>
+        <div class="row">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-jet"/></svg></div>
+          <div><h3>Hydro Jetting</h3><p>High-pressure water that removes stubborn buildup, roots, and grease.</p></div>
+          <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/hydro-jetting">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. WHY US -->
+  <section id="why">
+    <div class="wrap">
+      <h2>Why Choose Us</h2>
+      <p class="intro">For home service and repairs, we can often come out the same day or the next day.</p>
+      <ul class="checks">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Emergency service</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Fully licensed and insured</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>2-year parts and labor warranty</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Same-day service</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Fully stocked service trucks</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Free estimates for existing customers</li>
+      </ul>
+      <p class="note"><strong>No salespeople.</strong> We don't employ any. We hire and keep training our plumbers to be knowledgeable service professionals, so you get honest advice, not a sales pitch.</p>
+    </div>
+  </section>
+
+  <!-- 4. ABOUT -->
+  <section id="about" class="alt">
+    <div class="wrap two">
+      <div>
+        <h2>About Us</h2>
+        <p>Mike Leonard's Plumbing &amp; Drain Cleaning has served Hershey, Hummelstown, Palmyra, and the Greater Harrisburg area since 1992. We're locally and family-owned, and we give back to the communities we serve through charitable donations.</p>
+        <p>Looking for a <a href="https://www.mikeleonardsplumbing.com/emergency-plumbing-services">plumber in Rutherford, PA</a> or a <a href="https://www.mikeleonardsplumbing.com/hydro-jetting">plumber in Hershey, PA</a>? Our fully stocked trucks are ready for same-day service, big job or small. We offer free estimates for existing customers and same-day estimates for those in need, and we back all parts we provide and install with a two-year parts-and-labor warranty.</p>
+        <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/hibu-video-splash"><svg aria-hidden="true"><use href="#i-play"/></svg>Watch Our Video</a>
+      </div>
+      <div>
+        <div class="facts">
+          <dl>
+            <dt>Since</dt><dd>1992</dd>
+            <dt>Owned by</dt><dd>A local family</dd>
+            <dt>Warranty</dt><dd>2 years, parts and labor</dd>
+            <dt>Salespeople</dt><dd>None</dd>
+          </dl>
+        </div>
+        <div class="about-links">
+          <a class="btn btn-plain btn-full" href="https://www.mikeleonardsplumbing.com/about">More About Us</a>
+          <a class="btn btn-plain btn-full" href="https://www.mikeleonardsplumbing.com/community-involvement">Community Involvement</a>
+          <a class="btn btn-plain btn-full" href="https://www.mikeleonardsplumbing.com/blog">Read Our Blog</a>
+          <a class="btn btn-plain btn-full" href="https://www.mikeleonardsplumbing.com/reviews"><svg aria-hidden="true" style="color:#e0a100"><use href="#i-star"/></svg>Read or Leave a Review</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <h2>Common Questions</h2>
+      <p class="intro">Press a question to see the answer.</p>
+      <details>
+        <summary>What makes you different from other plumbers? <span class="sign" aria-hidden="true"></span></summary>
+        <div class="answer">
+          <p>We're a locally owned business established in 1992 with deep ties to the community. Our technicians focus on service, not sales. We don't use high-pressure tactics; our team is trained to give expert repairs and honest advice.</p>
+          <p>We also give a 2-year parts-and-labor warranty on all items we provide and install, a benefit rarely matched by others.</p>
+        </div>
+      </details>
+      <details>
+        <summary>What emergency services do you provide for homes? <span class="sign" aria-hidden="true"></span></summary>
+        <div class="answer">
+          <p>We prioritize a swift response to urgent problems like burst pipes, failing well tanks, severe leaks, back-ups, and water outages. Our fully stocked trucks mean we can often fix the problem the same day.</p>
+          <p>We aim to get your home working again quickly while keeping to the highest safety and licensing standards.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Can you handle difficult drain and sewer problems? <span class="sign" aria-hidden="true"></span></summary>
+        <div class="answer">
+          <p>Yes. Sewer camera inspections show us exactly where a blockage or damage is. For stubborn debris, high-pressure hydro jetting clears pipes thoroughly. It's a non-invasive and highly effective fix for chronic drain problems.</p>
+          <p>This keeps your sewer and drain lines clear of roots, grease, and scale buildup for years to come.</p>
+        </div>
+      </details>
+      <details>
+        <summary>What water heater services do you offer? <span class="sign" aria-hidden="true"></span></summary>
+        <div class="answer">
+          <p>We support both standard tank-style and tankless water heaters: installation, routine maintenance, and full replacement. We can help you decide whether a tankless model is a more energy-efficient choice for your household.</p>
+          <p>Our technicians know all major brands and can troubleshoot pilot lights or a lack of hot water, and we install new heaters correctly to maximize efficiency and lifespan.</p>
+        </div>
+      </details>
+      <a class="btn btn-plain" href="https://www.mikeleonardsplumbing.com/faqs" style="margin-top:10px">See All Questions</a>
+    </div>
+  </section>
+
+  <!-- 6. CONTACT -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <h2>Contact Us</h2>
+      <p class="intro">Call us, ask us to call you back, or send a message.</p>
+      <div class="contact-grid">
+        <div class="panel">
+          <h3>Phone</h3>
+          <a class="big-phone" href="tel:+17175334499">(717) 533-4499</a>
+          <a class="btn btn-call btn-full" href="tel:+17175334499"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+          <a class="btn btn-main btn-full" href="https://www.mikeleonardsplumbing.com/request-call-back"><svg aria-hidden="true"><use href="#i-callback"/></svg>Request Call Back</a>
+          <a class="btn btn-plain btn-full" href="https://www.mikeleonardsplumbing.com/contact"><svg aria-hidden="true"><use href="#i-mail"/></svg>Send a Message</a>
+        </div>
+        <div class="panel">
+          <h3>Office Hours</h3>
+          <table class="hours-table">
+            <tr><td>Monday – Friday</td><td>7:00 am – 5:00 pm</td></tr>
+            <tr><td>Saturday – Sunday</td><td>Closed</td></tr>
+          </table>
+          <span class="badge">Emergency services available</span>
+        </div>
+        <div class="panel">
+          <h3>Areas We Serve</h3>
+          <ul class="hero-points" style="color:var(--navy)">
+            <li><svg aria-hidden="true" style="color:var(--green)"><use href="#i-check"/></svg>Hershey, PA</li>
+            <li><svg aria-hidden="true" style="color:var(--green)"><use href="#i-check"/></svg>Hummelstown, PA</li>
+            <li><svg aria-hidden="true" style="color:var(--green)"><use href="#i-check"/></svg>Palmyra, PA</li>
+            <li><svg aria-hidden="true" style="color:var(--green)"><use href="#i-check"/></svg>Greater Harrisburg, PA</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>Plumbing Services</h4>
+        <ul>
+          <li><a href="https://www.mikeleonardsplumbing.com/emergency-plumbing-services">Emergency Plumbing Services</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/water-heaters">Water Heaters</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/water-heater-replacement">Water Heater Replacement</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/tankless-water-heaters">Tankless Water Heaters</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/well-systems">Well Systems</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/water-treatment-for-public-systems">Water Treatment for Public Systems</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/water-treatment-for-well-water">Water Treatment for Well Water</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/backflow-testing">Backflow Testing</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/bathroom-remodeling">Bathroom Remodeling</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Drain Services</h4>
+        <ul>
+          <li><a href="https://www.mikeleonardsplumbing.com/drain-cleaning">Drain Cleaning</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/sewer-camera-inspections">Sewer Camera Inspections</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/hydro-jetting">Hydro Jetting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Company</h4>
+        <ul>
+          <li><a href="https://www.mikeleonardsplumbing.com/">Home</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/about">About</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/blog">Blog</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/community-involvement">Community Involvement</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/faqs">FAQs</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/reviews">Reviews</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/hibu-video-splash">Watch Our Video</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><a href="tel:+17175334499"><strong>(717) 533-4499</strong></a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/contact">Contact / Send a Message</a></li>
+          <li><a href="https://www.mikeleonardsplumbing.com/request-call-back">Request Call Back</a></li>
+        </ul>
+        <div class="social">
+          <a href="https://facebook.com/116205995069353" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6c0-.9.6-1 1-1h2V1.5h-3C10.7 1.5 10 4 10 5.7V8H7.5v3.7H10V22h4V11.7h3l.5-3.7z"/></svg>Facebook</a>
+          <a href="https://instagram.com/mikeleonardsplumbing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM16.2 2H7.8C4.6 2 2 4.6 2 7.8v8.4C2 19.4 4.6 22 7.8 22h8.4c3.2 0 5.8-2.6 5.8-5.8V7.8C22 4.6 19.4 2 16.2 2zm4 14.2a4 4 0 0 1-4 4H7.8a4 4 0 0 1-4-4V7.8a4 4 0 0 1 4-4h8.4a4 4 0 0 1 4 4z"/></svg>Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="legal">
+      © 2026 Mike Leonard's Plumbing &amp; Drain Cleaning. All Rights Reserved.
+      <ul>
+        <li><a href="https://www.mikeleonardsplumbing.com/privacy-policy">Privacy Policy</a></li>
+        <li><a href="http://budurl.com/hibuprivacy">hibu Privacy Policy</a></li>
+        <li><a href="http://budurl.com/hibucookie">Do Not Share My Information</a></li>
+        <li><a href="http://budurl.com/hibuconditionsofuse">Conditions of Use</a></li>
+        <li><a href="http://budurl.com/hibunotice">Notice and Take Down Policy</a></li>
+        <li><a href="http://b.link/accessibility">Website Accessibility Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+17175334499"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-main" href="https://www.mikeleonardsplumbing.com/request-call-back"><svg aria-hidden="true"><use href="#i-callback"/></svg>Call Me Back</a>
+</div>
+
+<script>
+  // Text size buttons (remembers the choice)
+  const root = document.documentElement;
+  const btns = document.querySelectorAll('.text-size button');
+  function setSize(s){
+    root.classList.toggle('big', s === 'big');
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.size === s));
+    try { localStorage.setItem('textSize', s); } catch(e){}
+  }
+  btns.forEach(b => b.addEventListener('click', () => setSize(b.dataset.size)));
+  try { if (localStorage.getItem('textSize') === 'big') setSize('big'); } catch(e){}
+
+  // Call back form: send without leaving the page, show a clear message
+  const form = document.querySelector('.cb-form');
+  const status = form.querySelector('.form-status');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const btn = form.querySelector('button[type=submit]');
+    btn.disabled = true; status.className = 'form-status'; status.textContent = 'Sending…';
+    try {
+      const url = form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/');
+      const res = await fetch(url, { method:'POST', headers:{ 'Accept':'application/json' }, body:new FormData(form) });
+      if (!res.ok) throw new Error();
+      form.reset();
+      status.className = 'form-status ok';
+      status.textContent = 'Thank you! Your request was sent. We will call you soon.';
+    } catch {
+      status.className = 'form-status err';
+      status.textContent = 'Sorry, that did not send. Please call us at (717) 533-4499.';
+    } finally { btn.disabled = false; }
+  });
+</script>
+</body>
+</html>
