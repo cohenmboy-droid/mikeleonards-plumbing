@@ -46,7 +46,18 @@
   header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);box-shadow:0 1px 0 var(--line),0 4px 14px rgba(15,27,45,.04);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:78px}
   .brand{display:block;text-decoration:none;flex:none}
-  .brand img{height:60px;width:auto}
+  .brand img{height:48px;width:auto}
+  .brand-wrap{flex:none}
+  .hire-bar{display:flex;align-items:center;justify-content:center;gap:16px;padding:13px 16px 13px;background:#ecfbf2;border-bottom:1px solid #c6eed6;color:#14532d;font-size:15px;text-decoration:none}
+  .hire-bar:hover b{text-decoration:underline}
+  .hire-bar b{color:#15803d}
+  .hire-sticker{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;flex:none;border-radius:999px;background:#16a34a;color:#fff;
+    font:800 13px/1 Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;white-space:nowrap;text-decoration:none;
+    transform:rotate(-5deg);box-shadow:0 0 0 3px #fff,0 0 0 4px rgba(22,163,74,.35),0 6px 14px rgba(15,27,45,.18);transition:transform .15s}
+  .hire-bar:hover .hire-sticker{transform:rotate(0) scale(1.06)}
+  .hire-sticker .dot{width:8px;height:8px;border-radius:50%;background:#fff;animation:hirepulse 1.6s ease-in-out infinite}
+  @keyframes hirepulse{0%,100%{opacity:1}50%{opacity:.35}}
+  @media (prefers-reduced-motion:reduce){.hire-sticker .dot{animation:none}}
   nav ul{display:flex;list-style:none;gap:2px}
   nav a{display:block;white-space:nowrap;padding:8px 12px;font-size:15px;font-weight:500;color:var(--muted);text-decoration:none;border-radius:6px}
   nav a:hover{color:var(--text);background:var(--bg2)}
@@ -235,7 +246,7 @@
   footer{background:#0f1b2d;color:#e8edf4;padding:60px 0 26px;font-size:15px;--muted:#a9b4c4;--dim:#8a96a8;--line:#22314a;--line2:#33445f}
   footer .brand img{filter:brightness(0) invert(1)}
   .fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px}
-  footer .brand img{height:70px}
+  footer .brand img{height:56px}
   footer .blurb{color:var(--muted);margin:14px 0 18px;max-width:300px}
   footer h5{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
   footer ul{list-style:none}
@@ -263,7 +274,10 @@
     body{font-size:17px;padding-bottom:74px}
     section{padding:68px 0}
     header .wrap{height:66px}
-    .brand img{height:46px}
+    .brand img{height:38px}
+    .hire-bar{gap:12px;font-size:14px}
+    .hire-bar .long{display:none}
+    .hire-sticker{padding:6px 11px;font-size:11px}
     .head-cta{display:none}
     .hero{background:linear-gradient(rgba(255,255,255,.9),rgba(255,255,255,.96)),url("hero.jpg") center/cover}
     .hero .wrap{padding-top:44px;padding-bottom:52px}
@@ -314,9 +328,17 @@
   <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM16.2 2H7.8C4.6 2 2 4.6 2 7.8v8.4C2 19.4 4.6 22 7.8 22h8.4c3.2 0 5.8-2.6 5.8-5.8V7.8C22 4.6 19.4 2 16.2 2zm4 14.2a4 4 0 0 1-4 4H7.8a4 4 0 0 1-4-4V7.8a4 4 0 0 1 4-4h8.4a4 4 0 0 1 4 4z"/></symbol>
 </svg>
 
+<!-- NOW HIRING strip: links to the job post -->
+<a class="hire-bar" href="https://hire.teamlmi.com/jobs/plumber-60d9318d/" target="_blank" rel="noopener">
+  <span class="hire-sticker"><span class="dot" aria-hidden="true"></span>Now Hiring</span>
+  <span class="hire-text"><span class="long">Plumbers wanted. Join our family-owned team. </span><b>Apply now →</b></span>
+</a>
+
 <header>
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Mike Leonard's Plumbing &amp; Drain Cleaning, back to top"><img src="logo.png" alt="Mike Leonard's Plumbing &amp; Drain Cleaning"></a>
+    <div class="brand-wrap">
+      <a class="brand" href="#top" aria-label="Mike Leonard's Plumbing &amp; Drain Cleaning, back to top"><img src="logo.png" alt="Mike Leonard's Plumbing &amp; Drain Cleaning"></a>
+    </div>
     <nav aria-label="Main">
       <ul>
         <li><a href="#services">Services</a></li>
