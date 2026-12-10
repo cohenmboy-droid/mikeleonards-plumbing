@@ -55,7 +55,7 @@
   /* Hero */
   .hero{border-bottom:1px solid var(--line);background:
     linear-gradient(90deg,var(--bg) 0%,var(--bg) 40%,rgba(11,11,12,.85) 65%,rgba(11,11,12,.65) 100%),
-    url("https://le-cdn.hibuwebsites.com/e762568ec1214bc682f8342cfbb11675/dms3rep/multi/opt/mike-leonards-plumbing-and-drain-cleaning-hero-home-01-1920w.jpg") right center/cover no-repeat}
+    url("hero.jpg") right center/cover no-repeat}
   .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:stretch;padding-top:76px;padding-bottom:84px}
   /* Left column lines up with the call back card: top with its title, bottom with its edge */
   .hero-copy{display:flex;flex-direction:column;align-items:flex-start;padding-top:31px}
@@ -161,12 +161,8 @@
   .quote{padding:38px;border:1px solid var(--line2);border-radius:12px;background:var(--panel)}
   .quote h3{font-size:24px;margin-bottom:12px}
   .quote p{margin-bottom:24px}
-  .video{position:relative;display:block;aspect-ratio:4/3;border-radius:12px;overflow:hidden;border:1px solid var(--line2);text-decoration:none;
-    background:linear-gradient(0deg,rgba(0,0,0,.75),rgba(0,0,0,.1) 60%),url("https://le-cdn.hibuwebsites.com/e762568ec1214bc682f8342cfbb11675/dms3rep/multi/opt/mike-leonards-plumbing-and-drain-cleaning-hero-home-01-1920w.jpg") center/cover}
-  .video .play{position:absolute;inset:0;margin:auto;width:80px;height:80px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;transition:transform .2s}
-  .video .play svg{width:26px;height:26px;margin-left:4px}
-  .video:hover .play{transform:scale(1.06)}
-  .video .cap{position:absolute;left:22px;bottom:18px;font-weight:600}
+  .video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line2);background:#000}
+  .video video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
   .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
   .row .btn{min-height:46px;padding:0 18px;font-size:15px}
 
@@ -242,7 +238,7 @@
     header .wrap{height:66px}
     .brand img{height:46px}
     .head-cta{display:none}
-    .hero{background:linear-gradient(rgba(11,11,12,.88),rgba(11,11,12,.95)),url("https://le-cdn.hibuwebsites.com/e762568ec1214bc682f8342cfbb11675/dms3rep/multi/opt/mike-leonards-plumbing-and-drain-cleaning-hero-home-01-1920w.jpg") center/cover}
+    .hero{background:linear-gradient(rgba(11,11,12,.88),rgba(11,11,12,.95)),url("hero.jpg") center/cover}
     .hero .wrap{padding-top:44px;padding-bottom:52px}
     .hero-copy{padding-top:0}
     .hero-facts{grid-template-columns:1fr 1fr}
@@ -292,7 +288,7 @@
 
 <header>
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Mike Leonard's Plumbing &amp; Drain Cleaning, back to top"><img src="https://le-cdn.hibuwebsites.com/e762568ec1214bc682f8342cfbb11675/dms3rep/multi/opt/mike-leonards-plumbing-and-drain-cleaning-logo-02-426w.png" alt="Mike Leonard's Plumbing &amp; Drain Cleaning"></a>
+    <a class="brand" href="#top" aria-label="Mike Leonard's Plumbing &amp; Drain Cleaning, back to top"><img src="logo.png" alt="Mike Leonard's Plumbing &amp; Drain Cleaning"></a>
     <nav aria-label="Main">
       <ul>
         <li><a href="#services">Services</a></li>
@@ -334,15 +330,15 @@
         </ul>
       </div>
 
-      <!-- CALL BACK FORM: to change where requests go, replace the email in action="..." -->
+      <!-- CALL BACK FORM: sent by Web3Forms to the email on the Web3Forms account (change it at app.web3forms.com) -->
       <div class="card" id="callback">
         <h2>Request a Call Back</h2>
         <p class="sub">Prefer we call you? Fill this out and we'll get back to you. Our phones are answered all day, every day.</p>
-        <form id="cb" action="https://formsubmit.co/cohenmboy@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="New call back request from the website">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <form id="cb" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="59cac408-f4dc-4d31-8797-815324a7ed9e">
+          <input type="hidden" name="from_name" value="Mike Leonard's Website">
+          <input type="hidden" name="subject" value="New call back request from the website">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
           <div class="two">
             <div class="f"><label for="f-name">Name <em>Required</em></label><input id="f-name" name="Name" type="text" autocomplete="name" required></div>
             <div class="f"><label for="f-phone">Phone <em>Required</em></label><input id="f-phone" name="Phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
@@ -403,56 +399,55 @@
 
       <div class="group"><h3>Plumbing</h3><span>9 services</span></div>
       <div class="services">
-        <a class="svc urgent" href="https://www.mikeleonardsplumbing.com/emergency-plumbing-services">
+        <a class="svc urgent" href="emergency-plumbing-services.html">
           <span class="ic"><svg aria-hidden="true"><use href="#siren"/></svg></span>
           <h4>Emergency Plumbing</h4>
           <p>Burst pipes, major leaks, back-ups and outages. We respond fast to limit damage.</p>
           <span class="more">Learn more →</span>
         </a>
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/water-heaters">
+        <a class="svc" href="water-heaters.html">
           <span class="ic"><svg aria-hidden="true"><use href="#heater"/></svg></span>
           <h4>Water Heaters</h4>
           <p>Installation, repair and maintenance for tank and tankless water heaters.</p>
           <span class="more">Learn more →</span>
         </a>
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/water-heater-replacement">
+        <a class="svc" href="water-heater-replacement.html">
           <span class="ic"><svg aria-hidden="true"><use href="#heater"/></svg></span>
           <h4>Water Heater Replacement</h4>
           <p>Full replacement, installed correctly for efficiency and a long life.</p>
           <span class="more">Learn more →</span>
         </a>
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/tankless-water-heaters">
+        <a class="svc" href="tankless-water-heaters.html">
           <span class="ic"><svg aria-hidden="true"><use href="#bolt"/></svg></span>
           <h4>Tankless Water Heaters</h4>
           <p>Energy-efficient, on-demand hot water for your household.</p>
           <span class="more">Learn more →</span>
         </a>
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/well-systems">
+        <a class="svc" href="well-systems.html">
           <span class="ic"><svg aria-hidden="true"><use href="#well"/></svg></span>
           <h4>Well Systems</h4>
           <p>Installation, maintenance and repair for all pumps and well tanks.</p>
           <span class="more">Learn more →</span>
         </a>
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/water-treatment-for-public-systems">
+        <a class="svc" href="water-treatment-for-public-systems.html">
           <span class="ic"><svg aria-hidden="true"><use href="#drop"/></svg></span>
           <h4>Water Treatment for Public Systems</h4>
           <p>Cleaner, safer, better-tasting water from your public supply.</p>
           <span class="more">Learn more →</span>
         </a>
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/water-treatment-for-well-water">
+        <a class="svc" href="water-treatment-for-well-water.html">
           <span class="ic"><svg aria-hidden="true"><use href="#house"/></svg></span>
           <h4>Water Treatment for Well Water</h4>
           <p>Treatment systems that keep your private well water safe and clean.</p>
           <span class="more">Learn more →</span>
         </a>
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/backflow-testing">
+        <a class="svc" href="backflow-testing.html">
           <span class="ic"><svg aria-hidden="true"><use href="#valve"/></svg></span>
           <h4>Backflow Testing</h4>
           <p>Install, test and repair backflow assemblies as your water provider requires.</p>
           <span class="more">Learn more →</span>
         </a>
-        <!-- The old site's /bathroom-remodeling page is missing (404), so this opens the call back form with the service selected -->
-        <a class="svc" href="#callback" data-service="Bathroom Remodeling">
+            <a class="svc" href="#callback" data-service="Bathroom Remodeling">
           <span class="ic"><svg aria-hidden="true"><use href="#bath"/></svg></span>
           <h4>Bathroom Remodeling</h4>
           <p>Tubs, toilets, vanities, showers, sinks and fixtures. No job too big or small.</p>
@@ -462,19 +457,19 @@
 
       <div class="group"><h3>Drain Cleaning</h3><span>3 services</span></div>
       <div class="services">
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/drain-cleaning">
+        <a class="svc" href="drain-cleaning.html">
           <span class="ic"><svg aria-hidden="true"><use href="#drain"/></svg></span>
           <h4>Drain Cleaning</h4>
           <p>Clears clogs and blockages using advanced equipment and techniques.</p>
           <span class="more">Learn more →</span>
         </a>
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/sewer-camera-inspections">
+        <a class="svc" href="sewer-camera-inspections.html">
           <span class="ic"><svg aria-hidden="true"><use href="#camera"/></svg></span>
           <h4>Sewer Camera Inspections</h4>
           <p>A camera look inside your sewer line to find the problem and plan the fix.</p>
           <span class="more">Learn more →</span>
         </a>
-        <a class="svc" href="https://www.mikeleonardsplumbing.com/hydro-jetting">
+        <a class="svc" href="hydro-jetting.html">
           <span class="ic"><svg aria-hidden="true"><use href="#jet"/></svg></span>
           <h4>Hydro Jetting</h4>
           <p>High-pressure water that clears stubborn buildup, roots and grease.</p>
@@ -542,7 +537,7 @@
       <div class="quote">
         <h3>No salespeople. Just service professionals.</h3>
         <p>When you call Mike Leonard's, we won't send a salesperson to your house because we don't employ any. Instead, we hire and continually train our plumbers to be knowledgeable service professionals.</p>
-        <a class="btn btn-blue" href="https://www.mikeleonardsplumbing.com/contact">Call for Service</a>
+        <a class="btn btn-blue" href="tel:+17175334499"><svg aria-hidden="true"><use href="#phone"/></svg>Call for Service</a>
       </div>
     </div>
   </section>
@@ -550,19 +545,20 @@
   <!-- ABOUT -->
   <section id="about">
     <div class="wrap split">
-      <a class="video" href="https://www.mikeleonardsplumbing.com/hibu-video-splash" aria-label="Watch our video">
-        <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
-        <span class="cap">Watch our video</span>
-      </a>
+      <div class="video">
+        <video controls playsinline preload="metadata" poster="hero.jpg" aria-label="Video: Mike Leonard's Plumbing &amp; Drain Cleaning">
+          <source src="video.mp4" type="video/mp4">
+        </video>
+      </div>
       <div>
         <span class="label">About Us</span>
         <h2 style="font-size:clamp(30px,3.4vw,40px);font-weight:800;margin:10px 0 14px">Locally and family-owned since 1992</h2>
-        <p>Looking for a professional <a href="https://www.mikeleonardsplumbing.com/emergency-plumbing-services">plumber in Rutherford, PA</a>? We've served Hershey, Hummelstown, Palmyra and the Greater Harrisburg area since 1992 with quality craftsmanship, prompt response times and exceptional customer service.</p>
-        <p>Our fully stocked trucks are ready for same-day service, big job or small. We offer free estimates for existing customers, same-day estimates for those in need, and we give back to our communities through charitable donations. Choose us when you need a <a href="https://www.mikeleonardsplumbing.com/hydro-jetting">plumber in Hershey, PA</a>.</p>
+        <p>Looking for a professional <a href="emergency-plumbing-services.html">plumber in Rutherford, PA</a>? We've served Hershey, Hummelstown, Palmyra and the Greater Harrisburg area since 1992 with quality craftsmanship, prompt response times and exceptional customer service.</p>
+        <p>Our fully stocked trucks are ready for same-day service, big job or small. We offer free estimates for existing customers, same-day estimates for those in need, and we give back to our communities through charitable donations. Choose us when you need a <a href="hydro-jetting.html">plumber in Hershey, PA</a>.</p>
         <div class="row">
-          <a class="btn btn-line" href="https://www.mikeleonardsplumbing.com/about">About Us</a>
-          <a class="btn btn-line" href="https://www.mikeleonardsplumbing.com/community-involvement">Community</a>
-          <a class="btn btn-line" href="https://www.mikeleonardsplumbing.com/blog">Blog</a>
+          <a class="btn btn-line" href="about.html">About Us</a>
+          <a class="btn btn-line" href="community-involvement.html">Community</a>
+          <a class="btn btn-line" href="blog.html">Blog</a>
         </div>
       </div>
     </div>
@@ -614,7 +610,7 @@
           <div class="ans"><p>We install, maintain and replace both standard tank-style and tankless water heaters, and we can help you decide whether tankless is the more energy-efficient choice. Our technicians know all major brands.</p></div>
         </details>
       </div>
-      <p class="center-link"><a href="https://www.mikeleonardsplumbing.com/faqs">View all FAQs →</a></p>
+      <p class="center-link"><a href="faqs.html">View all FAQs →</a></p>
     </div>
   </section>
 
@@ -636,8 +632,8 @@
           <h4>Contact</h4>
           <a class="phone" href="tel:+17175334499">(717) 533-4499</a>
           <ul>
-            <li><a href="https://www.mikeleonardsplumbing.com/contact">Send a message →</a></li>
-            <li><a href="https://www.mikeleonardsplumbing.com/request-call-back">Request a call back →</a></li>
+            <li><a href="#callback">Send us a message →</a></li>
+            <li><a href="#callback">Request a call back →</a></li>
           </ul>
         </div>
         <div>
@@ -668,7 +664,7 @@
   <div class="wrap">
     <div class="fcols">
       <div>
-        <a class="brand" href="#top" aria-label="Mike Leonard's Plumbing &amp; Drain Cleaning, back to top"><img src="https://le-cdn.hibuwebsites.com/e762568ec1214bc682f8342cfbb11675/dms3rep/multi/opt/mike-leonards-plumbing-and-drain-cleaning-logo-02-426w.png" alt="Mike Leonard's Plumbing &amp; Drain Cleaning"></a>
+        <a class="brand" href="#top" aria-label="Mike Leonard's Plumbing &amp; Drain Cleaning, back to top"><img src="logo.png" alt="Mike Leonard's Plumbing &amp; Drain Cleaning"></a>
         <p class="blurb">Great service with a great warranty. Family-owned since 1992.</p>
         <div class="social">
           <a href="https://www.facebook.com/116205995069353" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><use href="#fb"/></svg></a>
@@ -678,39 +674,39 @@
       <div>
         <h5>Plumbing</h5>
         <ul>
-          <li><a href="https://www.mikeleonardsplumbing.com/emergency-plumbing-services">Emergency Plumbing Services</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/water-heaters">Water Heaters</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/water-heater-replacement">Water Heater Replacement</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/tankless-water-heaters">Tankless Water Heaters</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/well-systems">Well Systems</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/water-treatment-for-public-systems">Water Treatment for Public Systems</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/water-treatment-for-well-water">Water Treatment for Well Water</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/backflow-testing">Backflow Testing</a></li>
+          <li><a href="emergency-plumbing-services.html">Emergency Plumbing Services</a></li>
+          <li><a href="water-heaters.html">Water Heaters</a></li>
+          <li><a href="water-heater-replacement.html">Water Heater Replacement</a></li>
+          <li><a href="tankless-water-heaters.html">Tankless Water Heaters</a></li>
+          <li><a href="well-systems.html">Well Systems</a></li>
+          <li><a href="water-treatment-for-public-systems.html">Water Treatment for Public Systems</a></li>
+          <li><a href="water-treatment-for-well-water.html">Water Treatment for Well Water</a></li>
+          <li><a href="backflow-testing.html">Backflow Testing</a></li>
         </ul>
       </div>
       <div>
         <h5>Drain Cleaning</h5>
         <ul>
-          <li><a href="https://www.mikeleonardsplumbing.com/drain-cleaning">Drain Cleaning</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/sewer-camera-inspections">Sewer Camera Inspections</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/hydro-jetting">Hydro Jetting</a></li>
+          <li><a href="drain-cleaning.html">Drain Cleaning</a></li>
+          <li><a href="sewer-camera-inspections.html">Sewer Camera Inspections</a></li>
+          <li><a href="hydro-jetting.html">Hydro Jetting</a></li>
         </ul>
         <h5 style="margin-top:24px">Contact</h5>
         <ul>
           <li><a href="tel:+17175334499">(717) 533-4499</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/contact">Contact Us</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/request-call-back">Request Call Back</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#callback">Request Call Back</a></li>
         </ul>
       </div>
       <div>
         <h5>Company</h5>
         <ul>
-          <li><a href="https://www.mikeleonardsplumbing.com/">Home</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/about">About</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/blog">Blog</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/community-involvement">Community Involvement</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/faqs">FAQs</a></li>
-          <li><a href="https://www.mikeleonardsplumbing.com/reviews">Reviews</a></li>
+          <li><a href="#top">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="community-involvement.html">Community Involvement</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="#reviews">Reviews</a></li>
           <li><a href="#careers">Careers</a></li>
         </ul>
       </div>
@@ -718,12 +714,7 @@
     <div class="legal">
       <span>© 2026 Mike Leonard's Plumbing &amp; Drain Cleaning. All rights reserved.</span>
       <ul>
-        <li><a href="https://www.mikeleonardsplumbing.com/privacy-policy">Privacy Policy</a></li>
-        <li><a href="http://budurl.com/hibuprivacy">hibu Privacy Policy</a></li>
-        <li><a href="http://budurl.com/hibucookie">Do Not Share My Information</a></li>
-        <li><a href="http://budurl.com/hibuconditionsofuse">Conditions of Use</a></li>
-        <li><a href="http://budurl.com/hibunotice">Notice and Take Down Policy</a></li>
-        <li><a href="http://b.link/accessibility">Website Accessibility Policy</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
       </ul>
     </div>
   </div>
@@ -736,20 +727,24 @@
 
 <script>
   // Service links that pre-select a service in the form
-  document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('click', () => {
-    document.getElementById('f-svc').value = a.dataset.service;
-  }));
+  const svcSel = document.getElementById('f-svc');
+  document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('click', () => { if (svcSel) svcSel.value = a.dataset.service; }));
+  const wanted = new URLSearchParams(location.search).get('service');
+  if (svcSel && wanted) svcSel.value = wanted;
 
   // Send the call back form without leaving the page
   const form = document.getElementById('cb');
-  const status = form.querySelector('.status');
-  form.addEventListener('submit', async e => {
+  const status = form && form.querySelector('.status');
+  if (form) form.addEventListener('submit', async e => {
     e.preventDefault();
     const btn = form.querySelector('button[type=submit]');
     btn.disabled = true; status.className = 'status'; status.textContent = 'Sending…';
     try {
-      const res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), { method:'POST', headers:{ Accept:'application/json' }, body:new FormData(form) });
-      if (!res.ok) throw 0;
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 20000);
+      const res = await fetch(form.action, { method:'POST', headers:{ Accept:'application/json' }, body:new FormData(form), signal:ctl.signal });
+      clearTimeout(t);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success === false) throw 0;
       form.reset();
       status.className = 'status ok'; status.textContent = '✓ Request sent. We\'ll call you back soon.';
     } catch (err) {

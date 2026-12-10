@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Well Systems | Mike Leonard's Plumbing &amp; Drain Cleaning</title>
+<meta name="description" content="Well Systems from Mike Leonard&#39;s Plumbing &amp; Drain Cleaning in Hershey, PA. Call (717) 533-4499.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0b0c; --bg2:#111113; --panel:#17171a; --line:#26262a; --line2:#34343a;
+    --text:#f4f4f5; --muted:#a1a1aa; --dim:#71717a;
+    --blue:#2f7fe8; --blue-h:#1f6bd0; --blue-soft:rgba(47,127,232,.12);
+    --red:#ef4444; --gold:#fbbc04; --green:#34c77b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.65;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  h1,h2,h3,h4{line-height:1.15;letter-spacing:-.02em}
+  :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:12px 16px;z-index:100;font-weight:700}
+  .skip:focus{left:12px;top:12px}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:8px;border:1px solid transparent;
+    font:600 16px/1 Inter,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .15s,border-color .15s}
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-blue:hover{background:var(--blue-h)}
+  .btn-line{background:transparent;color:#fff;border-color:var(--line2)}
+  .btn-line:hover{border-color:#fff}
+  .btn-white{background:#fff;color:#0b0b0c}
+  .btn-white:hover{background:#e4e4e7}
+  .btn-full{width:100%}
+  .btn:disabled{opacity:.6;cursor:wait}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:78px}
+  .brand{display:block;text-decoration:none;flex:none}
+  .brand img{height:60px;width:auto;filter:brightness(0) invert(1)}
+  nav ul{display:flex;list-style:none;gap:2px}
+  nav a{display:block;padding:8px 12px;font-size:15px;font-weight:500;color:var(--muted);text-decoration:none;border-radius:6px}
+  nav a:hover{color:#fff;background:var(--panel)}
+  .head-cta{display:flex;align-items:center;gap:10px}
+  .head-cta .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+  /* Hero */
+  .hero{border-bottom:1px solid var(--line);background:
+    linear-gradient(90deg,var(--bg) 0%,var(--bg) 40%,rgba(11,11,12,.85) 65%,rgba(11,11,12,.65) 100%),
+    url("hero.jpg") right center/cover no-repeat}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:stretch;padding-top:76px;padding-bottom:84px}
+  /* Left column lines up with the call back card: top with its title, bottom with its edge */
+  .hero-copy{display:flex;flex-direction:column;align-items:flex-start;padding-top:31px}
+  .hero-copy .label{margin-top:0}
+  .hero-copy h1{margin-top:12px}
+  .hero-facts{list-style:none;margin-top:auto;width:100%;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line2);border-radius:12px;background:rgba(23,23,26,.85)}
+  .hero-facts li{padding:18px 16px;border-right:1px solid var(--line2)}
+  .hero-facts li:last-child{border-right:0}
+  .hero-facts b{display:block;font-size:20px;font-weight:800}
+  .hero-facts span{font-size:13px;color:var(--muted)}
+  .hero .rating{margin-bottom:28px}
+  .label{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+  .hero h1{font-size:clamp(38px,4.8vw,58px);font-weight:800;margin:14px 0 18px}
+  .hero p{font-size:19px;color:#d4d4d8;max-width:540px}
+  .hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 28px}
+  .rating{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-size:15px;color:var(--muted)}
+  .rating .stars{display:flex;gap:2px;color:var(--gold)}
+  .rating .stars svg{width:18px;height:18px}
+  .rating b{color:#fff}
+
+  /* Form card */
+  .card{background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:30px}
+  .card h2{font-size:24px;margin-bottom:4px}
+  .card .sub{color:var(--muted);font-size:15px;margin-bottom:20px}
+  .f{margin-bottom:14px}
+  .f label,.f legend{display:flex;justify-content:space-between;font-size:14px;font-weight:600;margin-bottom:6px}
+  .f em{font-style:normal;font-weight:400;color:var(--dim);font-size:13px}
+  .f input,.f select,.f textarea{width:100%;font:inherit;font-size:16px;color:var(--text);background:var(--bg);border:1px solid var(--line2);border-radius:8px;min-height:50px;padding:0 14px}
+  .f textarea{min-height:88px;padding:12px 14px;resize:vertical}
+  .f select{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a1a1aa' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:18px}
+  .f select option,.f select optgroup{background:#17171a;color:#fff}
+  .f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 3px rgba(47,127,232,.25)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  fieldset{border:0;min-width:0}
+  .pick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .f .pick label{display:flex;justify-content:flex-start;align-items:center;gap:12px;min-height:50px;padding:0 14px;margin:0;border:1px solid var(--line2);border-radius:8px;background:var(--bg);font-weight:500;font-size:15px;cursor:pointer}
+  .f .pick input{width:20px;height:20px;min-height:0;padding:0;border:0;flex:none;accent-color:var(--blue)}
+  .pick label:has(input:checked){border-color:var(--blue);background:var(--blue-soft)}
+  .status{min-height:22px;margin-top:10px;font-size:15px;font-weight:600}
+  .status.ok{color:var(--green)} .status.err{color:#fca5a5}
+  .card .foot{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+  .card .foot a{color:#fff;font-weight:700;text-decoration:none}
+
+  /* Trust bar */
+  .trust{border-bottom:1px solid var(--line);background:var(--bg2)}
+  .trust ul{list-style:none;display:grid;grid-template-columns:repeat(6,1fr)}
+  .trust li{display:flex;align-items:center;justify-content:center;gap:8px;padding:20px 10px;font-size:14px;font-weight:600;text-align:center}
+  .trust svg{width:18px;height:18px;color:var(--blue);flex:none}
+
+  /* Sections */
+  section{padding:92px 0;border-bottom:1px solid var(--line)}
+  section.alt{background:var(--bg2)}
+  .intro{max-width:660px;margin-bottom:42px}
+  .intro.center{margin:0 auto 42px;text-align:center}
+  .intro h2{font-size:clamp(30px,3.4vw,40px);font-weight:800;margin:10px 0 12px}
+  .intro p{color:var(--muted)}
+
+  /* Services */
+  .group{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:18px}
+  .group h3{font-size:20px}
+  .group span{color:var(--dim);font-size:14px}
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:52px}
+  .services:last-child{margin-bottom:0}
+  .svc{display:flex;flex-direction:column;padding:26px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-decoration:none;transition:border-color .15s}
+  .svc:hover{border-color:var(--blue)}
+  .svc .ic{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--blue-soft);color:var(--blue);margin-bottom:16px}
+  .svc .ic svg{width:22px;height:22px}
+  .svc h4{font-size:18px;margin-bottom:6px}
+  .svc p{font-size:15px;color:var(--muted);flex:1}
+  .svc .more{margin-top:16px;font-size:15px;font-weight:600;color:var(--blue)}
+  .svc.urgent .ic{background:rgba(239,68,68,.12);color:var(--red)}
+  .svc.urgent .more{color:var(--red)}
+
+  /* Reviews */
+  .review-box{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .score{display:flex;align-items:center;gap:22px;margin:22px 0 26px}
+  .score .big{font-size:72px;font-weight:800;line-height:1}
+  .score .stars{display:flex;gap:3px;color:var(--gold)}
+  .score .stars svg{width:26px;height:26px}
+  .score small{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+  .how{list-style:none;counter-reset:s;display:grid;gap:12px}
+  .how li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+  .how li::before{content:counter(s);flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:15px}
+  .how b{display:block}
+  .how span{color:var(--muted);font-size:15px}
+
+  /* Process */
+  .process{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .process div{border-top:2px solid var(--line2);padding-top:22px}
+  .process div:first-child{border-color:var(--blue)}
+  .process small{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+  .process h3{font-size:21px;margin-bottom:6px}
+  .process p{color:var(--muted)}
+  .process a{color:#fff}
+
+  /* Why */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .split p{color:var(--muted);margin-bottom:16px}
+  .split p a{color:#fff;text-underline-offset:4px;text-decoration-color:var(--blue)}
+  .checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin-top:8px}
+  .checks li{display:flex;gap:10px;font-weight:500}
+  .checks svg{width:20px;height:20px;color:var(--green);flex:none;margin-top:4px}
+  .quote{padding:38px;border:1px solid var(--line2);border-radius:12px;background:var(--panel)}
+  .quote h3{font-size:24px;margin-bottom:12px}
+  .quote p{margin-bottom:24px}
+  .video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line2);background:#000}
+  .video video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+  .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .row .btn{min-height:46px;padding:0 18px;font-size:15px}
+
+  /* Careers */
+  .hiring{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+  .hiring::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
+  .perks{list-style:none;border:1px solid var(--line2);border-radius:12px;overflow:hidden}
+  .perks li{display:flex;gap:14px;padding:20px 22px;background:var(--panel);border-bottom:1px solid var(--line)}
+  .perks li:last-child{border-bottom:0}
+  .perks svg{width:20px;height:20px;color:var(--blue);flex:none;margin-top:4px}
+  .perks span{display:block;color:var(--muted);font-size:15px}
+
+  /* FAQ */
+  .faq{max-width:840px;margin:0 auto;border-top:1px solid var(--line2)}
+  .faq details{border-bottom:1px solid var(--line2)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-weight:600;font-size:18px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary svg{width:20px;height:20px;flex:none;color:var(--muted);transition:transform .2s}
+  .faq details[open] summary svg{transform:rotate(45deg);color:var(--blue)}
+  .faq .ans{padding-bottom:22px;color:var(--muted)}
+  .faq .ans p+p{margin-top:10px}
+  .center-link{text-align:center;margin-top:30px}
+  .center-link a{color:var(--blue);font-weight:600;text-decoration:none}
+  .center-link a:hover{text-decoration:underline}
+
+  /* Contact */
+  .cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:44px;border-radius:12px;background:var(--blue);margin-bottom:20px}
+  .cta h2{font-size:clamp(26px,3vw,34px);font-weight:800}
+  .cta p{color:rgba(255,255,255,.9);margin-top:4px}
+  .cta .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .cta .btn-line{border-color:rgba(255,255,255,.6)}
+  .info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .info > div{padding:26px;border:1px solid var(--line2);border-radius:12px;background:var(--panel)}
+  .info h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .info .phone{display:block;font-size:26px;font-weight:800;text-decoration:none;margin-bottom:8px}
+  .info ul{list-style:none}
+  .info li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .info li:last-child{border-bottom:0}
+  .info li a{color:var(--blue);font-weight:600;text-decoration:none}
+  .info li a:hover{text-decoration:underline}
+  .info .em{display:block;margin-top:12px;color:var(--red);font-weight:600;font-size:15px}
+
+  /* Footer */
+  footer{background:#000;padding:60px 0 26px;font-size:15px}
+  .fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px}
+  footer .brand img{height:70px}
+  footer .blurb{color:var(--muted);margin:14px 0 18px;max-width:300px}
+  footer h5{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  footer ul{list-style:none}
+  footer li{margin-bottom:8px}
+  footer a{color:#d4d4d8;text-decoration:none}
+  footer a:hover{color:#fff;text-decoration:underline}
+  .social{display:flex;gap:10px}
+  .social a{width:40px;height:40px;border-radius:8px;border:1px solid var(--line2);display:grid;place-items:center}
+  .social a:hover{border-color:#fff}
+  .social svg{width:18px;height:18px;fill:#fff}
+  .legal{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--dim)}
+  .legal ul{display:flex;flex-wrap:wrap;gap:6px 18px}
+  .legal a{color:var(--dim)}
+
+  .mobile-bar{display:none}
+
+  @media (max-width:1180px){ nav{display:none} }
+  @media (max-width:980px){
+    .hero .wrap,.review-box,.split{grid-template-columns:1fr}
+    .services{grid-template-columns:1fr 1fr}
+    .trust ul{grid-template-columns:repeat(3,1fr)}
+    .fcols{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:680px){
+    body{font-size:17px;padding-bottom:74px}
+    section{padding:68px 0}
+    header .wrap{height:66px}
+    .brand img{height:46px}
+    .head-cta{display:none}
+    .hero{background:linear-gradient(rgba(11,11,12,.88),rgba(11,11,12,.95)),url("hero.jpg") center/cover}
+    .hero .wrap{padding-top:44px;padding-bottom:52px}
+    .hero-copy{padding-top:0}
+    .hero-facts{grid-template-columns:1fr 1fr}
+    .hero-facts li:nth-child(2){border-right:0}
+    .hero-facts li:nth-child(-n+2){border-bottom:1px solid var(--line2)}
+    .hero .btns .btn{width:100%}
+    .services,.process,.checks,.info,.fcols,.two{grid-template-columns:1fr}
+    .trust ul{grid-template-columns:1fr 1fr}
+    .trust li{justify-content:flex-start}
+    .card{padding:22px}
+    .cta{padding:30px 22px}
+    .cta .btns,.cta .btn{width:100%}
+    .score .big{font-size:60px}
+    .mobile-bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px;background:var(--bg);border-top:1px solid var(--line2)}
+    .mobile-bar .btn{min-height:50px;padding:0 10px}
+  }
+  /* Inner pages */
+  .page-hero{border-bottom:1px solid var(--line);background:radial-gradient(900px 300px at 85% -10%,rgba(47,127,232,.18),transparent 70%),var(--bg2)}
+  .page-hero .wrap{padding-top:56px;padding-bottom:52px}
+  .crumbs{display:flex;flex-wrap:wrap;gap:8px;list-style:none;font-size:14px;color:var(--dim);margin-bottom:18px}
+  .crumbs a{color:var(--muted);text-decoration:none}
+  .crumbs a:hover{color:#fff}
+  .crumbs li+li::before{content:"/";margin-right:8px;color:var(--line2)}
+  .page-hero h1{font-size:clamp(34px,4.4vw,52px);font-weight:800;max-width:860px}
+  .page-hero .lead{font-size:19px;color:var(--muted);max-width:760px;margin-top:16px}
+  .page-hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .page-body .wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:start;padding-top:64px;padding-bottom:80px}
+  .page-body.solo .wrap{grid-template-columns:minmax(0,820px)}
+  .prose h2{font-size:clamp(24px,2.6vw,30px);font-weight:800;margin:44px 0 14px}
+  .prose h3{font-size:21px;font-weight:700;margin:32px 0 10px}
+  .prose > :first-child{margin-top:0}
+  .prose p{color:#d4d4d8;margin:0 0 16px}
+  .prose ul{margin:0 0 20px;padding-left:22px}
+  .prose li{color:#d4d4d8;margin:7px 0;padding-left:4px}
+  .prose li::marker{color:var(--blue)}
+  .prose a{color:#7fb2f5}
+  .side{position:sticky;top:100px;display:grid;gap:18px}
+  .side .box{background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:24px}
+  .side h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+  .side .phone{display:block;font-size:26px;font-weight:800;text-decoration:none;margin-bottom:6px}
+  .side .note{font-size:15px;color:var(--muted);margin-bottom:16px}
+  .side .btn{width:100%}
+  .side .btn+.btn{margin-top:10px}
+  .side ul{list-style:none}
+  .side li a{display:block;padding:9px 0;border-bottom:1px solid var(--line);color:var(--muted);text-decoration:none;font-size:16px}
+  .side li:last-child a{border-bottom:0}
+  .side li a:hover,.side li a[aria-current]{color:#fff}
+  .side blockquote{font-size:16px;color:#d4d4d8;font-style:italic}
+  .side cite{display:block;margin-top:10px;font-style:normal;font-weight:600;font-size:15px;color:var(--muted)}
+  .side .promo{background:var(--blue-soft);border-color:rgba(47,127,232,.4);font-weight:600}
+  .posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .post{display:block;background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:24px;text-decoration:none;transition:border-color .15s}
+  .post:hover{border-color:var(--blue)}
+  .post small{color:var(--dim);font-size:14px}
+  .post h3{font-size:20px;margin:8px 0 10px}
+  .post p{color:var(--muted);font-size:16px}
+  .post span{display:inline-block;margin-top:12px;color:#7fb2f5;font-weight:600;font-size:15px}
+  .post-date{color:var(--dim);font-size:15px;margin-top:14px}
+  .page-cta{border-top:1px solid var(--line);background:var(--bg2)}
+  .page-cta .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding-top:44px;padding-bottom:44px}
+  .page-cta h2{font-size:28px;font-weight:800}
+  .page-cta p{color:var(--muted);margin-top:6px}
+  .page-cta .btns{display:flex;flex-wrap:wrap;gap:12px}
+  @media (max-width:900px){
+    .page-body .wrap{grid-template-columns:1fr;gap:36px;padding-top:44px;padding-bottom:56px}
+    .side{position:static}
+    .posts{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></symbol>
+  <symbol id="siren" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 18v-6a5 5 0 0 1 10 0v6M5 21h14v-3H5zM12 3v1M4.2 6.2l.7.7M19.8 6.2l-.7.7M2 12h1M21 12h1"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4"/></symbol>
+  <symbol id="award" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM8.2 13.9 7 22l5-3 5 3-1.2-8.1"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></symbol>
+  <symbol id="truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 6h12v10H2zM14 10h4l4 4v2h-8M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></symbol>
+  <symbol id="tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8zM7.5 7.5h.01"/></symbol>
+  <symbol id="drain" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 8v8M8 12h8M9 9l6 6M15 9l-6 6"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 10l5-3v10l-5-3M3 7h12v10H3z"/></symbol>
+  <symbol id="jet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h9M12 8v8M12 12h3M17 9l4-2M17 12h4M17 15l4 2"/></symbol>
+  <symbol id="heater" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3h12v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM12 9c-1.5 1.5-2 2.5-2 3.5a2 2 0 0 0 4 0c0-1-.5-2-2-3.5zM6 6h12"/></symbol>
+  <symbol id="bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="well" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 9h18L12 3zM6 9v6M18 9v6M4 15h16v6H4zM12 9v4"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3zM9 14a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="house" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 11 12 4l9 7M5 10v10h14V10M12 13s-2 2.2-2 3.5a2 2 0 0 0 4 0c0-1.3-2-3.5-2-3.5z"/></symbol>
+  <symbol id="valve" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 14h6M16 14h6M8 10h8v8H8zM12 10V5M9 5h6"/></symbol>
+  <symbol id="bath" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM6 12V5a2 2 0 0 1 4 0M7 20l-1 2M17 20l1 2"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M14 8V6c0-.9.6-1 1-1h2V1.5h-3C10.7 1.5 10 4 10 5.7V8H7.5v3.7H10V22h4V11.7h3l.5-3.7z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM16.2 2H7.8C4.6 2 2 4.6 2 7.8v8.4C2 19.4 4.6 22 7.8 22h8.4c3.2 0 5.8-2.6 5.8-5.8V7.8C22 4.6 19.4 2 16.2 2zm4 14.2a4 4 0 0 1-4 4H7.8a4 4 0 0 1-4-4V7.8a4 4 0 0 1 4-4h8.4a4 4 0 0 1 4 4z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Mike Leonard's Plumbing &amp; Drain Cleaning, back to top"><img src="logo.png" alt="Mike Leonard's Plumbing &amp; Drain Cleaning"></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#careers">Careers</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-blue" href="tel:+17175334499"><svg aria-hidden="true"><use href="#phone"/></svg>(717) 533-4499</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="index.html#services">Services</a></li><li aria-current="page">Well Systems</li></ol>
+      <h1>Well Systems and Services</h1>
+      <div class="btns"><a class="btn btn-blue" href="tel:+17175334499"><svg aria-hidden="true"><use href="#phone"/></svg>Call (717) 533-4499</a><a class="btn btn-line" href="index.html?service=Well%20Systems#callback">Request Call Back</a></div>
+    </div>
+  </div>
+  <div class="page-body">
+    <div class="wrap">
+      <article class="prose">
+        <h2>Get Well System Service From Mike Leonard&#39;s Plumbing &amp; Drain Cleaning</h2>
+        <p>When it comes to your well system, you need a service provider that is reliable, efficient, and experienced. Mike Leonard&#39;s Plumbing &amp; Drain Cleaning is the obvious choice to serve your well system needs in the Hershey, Hummelstown, Palmyra, and the Greater Harrisburg, PA area.</p>
+        <p>We are ready to answer your call and deliver the service you need when you need it. Our business specializes in:</p>
+        <ul>
+          <li>All types of well pumps</li>
+          <li>Well tanks</li>
+          <li>Constant pressure systems</li>
+          <li>Replacement of well pumps, tanks, and pressure tanks</li>
+        </ul>
+        <p>Call us today to schedule well system service.</p>
+        <h2>Why Choose Our Well System Services?</h2>
+        <ul>
+          <li>Same-day service availability</li>
+          <li>Quality craftsmanship</li>
+          <li>Knowledgeable team provides expert advice and solutions</li>
+          <li>Locally and family-owned business</li>
+          <li>Service within a 10-mile radius</li>
+        </ul>
+        <p>Don&#39;t hesitate to reach out to Mike Leonard&#39;s Plumbing &amp; Drain Cleaning for your well system needs.</p>
+        <h2>What Makes Us Different Than Other Well System Contractors?</h2>
+        <p>At Mike Leonard&#39;s Plumbing &amp; Drain Cleaning, we go beyond the ordinary to offer you exceptional services. We are not just plumbers; we ensure our customers are always satisfied. Our fully stocked service trucks are ready to handle any job, big or small.</p>
+        <p>You can trust us to deliver premier service, same-day estimates, and emergency plumbing and drain cleaning services. With us, you get a 2-year parts and labor warranty.</p>
+        <p>We have been serving our community since 1992, and we are proud to continue this tradition of excellence. Contact Mike Leonard&#39;s Plumbing &amp; Drain Cleaning today.</p>
+        <h2>Contact Us Today to Address Your Well System Issues</h2>
+        <p>Ready to experience the best in well system services? Contact Mike Leonard&#39;s Plumbing &amp; Drain Cleaning today. Whether you need well pump replacement, well tank replacement, or well pressure tank replacement, we are here to serve you.</p>
+        <p>We also offer free estimates for our existing customers. Let us take care of your well systems so you can focus on what matters most in your daily and work lives.</p>
+      </article>
+      <aside class="side">
+        <div class="box">
+          <h4>Call us</h4>
+          <a class="phone" href="tel:+17175334499">(717) 533-4499</a>
+          <p class="note">Calls answered all day, every day.</p>
+          <a class="btn btn-blue" href="tel:+17175334499"><svg aria-hidden="true"><use href="#phone"/></svg>Call Now</a>
+          <a class="btn btn-line" href="index.html?service=Well%20Systems#callback">Request Call Back</a>
+        </div>
+        <div class="box promo">No Well Service Job Is Too Big or Too Small for Us</div>
+        <div class="box"><h4>Related Plumbing Services</h4><ul><li><a href="emergency-plumbing-services.html">Emergency Plumbing Services</a></li><li><a href="water-heaters.html">Water Heaters</a></li><li><a href="water-heater-replacement.html">Water Heater Replacement</a></li><li><a href="tankless-water-heaters.html">Tankless Water Heaters</a></li><li><a href="well-systems.html" aria-current="page">Well Systems</a></li><li><a href="water-treatment-for-public-systems.html">Water Treatment for Public Systems</a></li><li><a href="water-treatment-for-well-water.html">Water Treatment for Well Water</a></li><li><a href="backflow-testing.html">Backflow Testing</a></li></ul></div>
+        <div class="box"><h4>What customers say</h4><blockquote>“Lucas Hellenthal from Mike Leonard’s Plumbing &amp; Drain Cleaning diagnosed the actual problem and had it corrected within 35 minutes. Totally professional and extremely knowledgeable. I will definitely call these folks again.”</blockquote><cite>Bill S.</cite></div>
+      </aside>
+    </div>
+  </div>
+  <div class="page-cta">
+    <div class="wrap">
+      <div><h2>Need a plumber? We're ready to help.</h2><p>Calls answered all day, every day. Same-day and emergency service available.</p></div>
+      <div class="btns"><a class="btn btn-blue" href="tel:+17175334499"><svg aria-hidden="true"><use href="#phone"/></svg>(717) 533-4499</a><a class="btn btn-line" href="index.html#callback">Request Call Back</a></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="brand" href="index.html" aria-label="Mike Leonard's Plumbing &amp; Drain Cleaning, back to top"><img src="logo.png" alt="Mike Leonard's Plumbing &amp; Drain Cleaning"></a>
+        <p class="blurb">Great service with a great warranty. Family-owned since 1992.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/116205995069353" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><use href="#fb"/></svg></a>
+          <a href="https://www.instagram.com/mikeleonardsplumbing" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><use href="#ig"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Plumbing</h5>
+        <ul>
+          <li><a href="emergency-plumbing-services.html">Emergency Plumbing Services</a></li>
+          <li><a href="water-heaters.html">Water Heaters</a></li>
+          <li><a href="water-heater-replacement.html">Water Heater Replacement</a></li>
+          <li><a href="tankless-water-heaters.html">Tankless Water Heaters</a></li>
+          <li><a href="well-systems.html">Well Systems</a></li>
+          <li><a href="water-treatment-for-public-systems.html">Water Treatment for Public Systems</a></li>
+          <li><a href="water-treatment-for-well-water.html">Water Treatment for Well Water</a></li>
+          <li><a href="backflow-testing.html">Backflow Testing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Drain Cleaning</h5>
+        <ul>
+          <li><a href="drain-cleaning.html">Drain Cleaning</a></li>
+          <li><a href="sewer-camera-inspections.html">Sewer Camera Inspections</a></li>
+          <li><a href="hydro-jetting.html">Hydro Jetting</a></li>
+        </ul>
+        <h5 style="margin-top:24px">Contact</h5>
+        <ul>
+          <li><a href="tel:+17175334499">(717) 533-4499</a></li>
+          <li><a href="index.html#contact">Contact Us</a></li>
+          <li><a href="index.html#callback">Request Call Back</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="community-involvement.html">Community Involvement</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="index.html#reviews">Reviews</a></li>
+          <li><a href="index.html#careers">Careers</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Mike Leonard's Plumbing &amp; Drain Cleaning. All rights reserved.</span>
+      <ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-blue" href="tel:+17175334499"><svg aria-hidden="true"><use href="#phone"/></svg>Call Now</a>
+  <a class="btn btn-line" href="index.html#callback">Call Me Back</a>
+</div>
+
+<script>
+  // Service links that pre-select a service in the form
+  const svcSel = document.getElementById('f-svc');
+  document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('click', () => { if (svcSel) svcSel.value = a.dataset.service; }));
+  const wanted = new URLSearchParams(location.search).get('service');
+  if (svcSel && wanted) svcSel.value = wanted;
+
+  // Send the call back form without leaving the page
+  const form = document.getElementById('cb');
+  const status = form && form.querySelector('.status');
+  if (form) form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const btn = form.querySelector('button[type=submit]');
+    btn.disabled = true; status.className = 'status'; status.textContent = 'Sending…';
+    try {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 20000);
+      const res = await fetch(form.action, { method:'POST', headers:{ Accept:'application/json' }, body:new FormData(form), signal:ctl.signal });
+      clearTimeout(t);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success === false) throw 0;
+      form.reset();
+      status.className = 'status ok'; status.textContent = '✓ Request sent. We\'ll call you back soon.';
+    } catch (err) {
+      status.className = 'status err'; status.textContent = 'Sorry, that didn\'t send. Please call (717) 533-4499.';
+    } finally { btn.disabled = false; }
+  });
+</script>
+</body>
+</html>
