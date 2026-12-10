@@ -5,16 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mike Leonard's Plumbing &amp; Drain Cleaning | Hershey, PA</title>
 <meta name="description" content="Family-owned plumbing and drain cleaning serving Hershey, Hummelstown, Palmyra and Greater Harrisburg, PA since 1992. Same-day service, 2-year parts and labor warranty. Call (717) 533-4499.">
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0b0b0c; --bg2:#111113; --panel:#17171a; --line:#26262a; --line2:#34343a;
-    --text:#f4f4f5; --muted:#a1a1aa; --dim:#71717a;
-    --blue:#2f7fe8; --blue-h:#1f6bd0; --blue-soft:rgba(47,127,232,.12);
-    --red:#ef4444; --gold:#fbbc04; --green:#34c77b;
+    --bg:#ffffff; --bg2:#f4f7fb; --panel:#ffffff; --line:#e3e8ef; --line2:#cfd7e3;
+    --text:#0f1b2d; --muted:#4a5568; --dim:#6b7686;
+    --blue:#1b6fe0; --blue-h:#155bbd; --blue-soft:rgba(27,111,224,.09);
+    --red:#dc2626; --gold:#f5a400; --green:#15803d;
+    --shadow:0 1px 2px rgba(15,27,45,.05),0 8px 24px rgba(15,27,45,.07);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -34,34 +35,34 @@
   .btn svg{width:18px;height:18px;flex:none}
   .btn-blue{background:var(--blue);color:#fff}
   .btn-blue:hover{background:var(--blue-h)}
-  .btn-line{background:transparent;color:#fff;border-color:var(--line2)}
-  .btn-line:hover{border-color:#fff}
+  .btn-line{background:#fff;color:var(--text);border-color:var(--line2)}
+  .btn-line:hover{border-color:var(--text)}
   .btn-white{background:#fff;color:#0b0b0c}
   .btn-white:hover{background:#e4e4e7}
   .btn-full{width:100%}
   .btn:disabled{opacity:.6;cursor:wait}
 
   /* Header */
-  header{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);box-shadow:0 1px 0 var(--line),0 4px 14px rgba(15,27,45,.04);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:78px}
   .brand{display:block;text-decoration:none;flex:none}
-  .brand img{height:60px;width:auto;filter:brightness(0) invert(1)}
+  .brand img{height:60px;width:auto}
   nav ul{display:flex;list-style:none;gap:2px}
-  nav a{display:block;padding:8px 12px;font-size:15px;font-weight:500;color:var(--muted);text-decoration:none;border-radius:6px}
-  nav a:hover{color:#fff;background:var(--panel)}
+  nav a{display:block;white-space:nowrap;padding:8px 12px;font-size:15px;font-weight:500;color:var(--muted);text-decoration:none;border-radius:6px}
+  nav a:hover{color:var(--text);background:var(--bg2)}
   .head-cta{display:flex;align-items:center;gap:10px}
   .head-cta .btn{min-height:44px;padding:0 18px;font-size:15px}
 
   /* Hero */
   .hero{border-bottom:1px solid var(--line);background:
-    linear-gradient(90deg,var(--bg) 0%,var(--bg) 40%,rgba(11,11,12,.85) 65%,rgba(11,11,12,.65) 100%),
+    linear-gradient(90deg,#fff 0%,#fff 38%,rgba(255,255,255,.88) 62%,rgba(255,255,255,.45) 100%),
     url("hero.jpg") right center/cover no-repeat}
   .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:stretch;padding-top:76px;padding-bottom:84px}
   /* Left column lines up with the call back card: top with its title, bottom with its edge */
   .hero-copy{display:flex;flex-direction:column;align-items:flex-start;padding-top:31px}
   .hero-copy .label{margin-top:0}
   .hero-copy h1{margin-top:12px}
-  .hero-facts{list-style:none;margin-top:auto;width:100%;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line2);border-radius:12px;background:rgba(23,23,26,.85)}
+  .hero-facts{list-style:none;margin-top:auto;width:100%;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line2);border-radius:12px;background:rgba(255,255,255,.94);box-shadow:var(--shadow)}
   .hero-facts li{padding:18px 16px;border-right:1px solid var(--line2)}
   .hero-facts li:last-child{border-right:0}
   .hero-facts b{display:block;font-size:20px;font-weight:800}
@@ -69,24 +70,24 @@
   .hero .rating{margin-bottom:28px}
   .label{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
   .hero h1{font-size:clamp(38px,4.8vw,58px);font-weight:800;margin:14px 0 18px}
-  .hero p{font-size:19px;color:#d4d4d8;max-width:540px}
+  .hero p{font-size:19px;color:var(--muted);max-width:540px}
   .hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 28px}
   .rating{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-size:15px;color:var(--muted)}
   .rating .stars{display:flex;gap:2px;color:var(--gold)}
   .rating .stars svg{width:18px;height:18px}
-  .rating b{color:#fff}
+  .rating b{color:var(--text)}
 
   /* Form card */
-  .card{background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:30px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:30px;box-shadow:0 2px 4px rgba(15,27,45,.05),0 18px 44px rgba(15,27,45,.12)}
   .card h2{font-size:24px;margin-bottom:4px}
   .card .sub{color:var(--muted);font-size:15px;margin-bottom:20px}
   .f{margin-bottom:14px}
   .f label,.f legend{display:flex;justify-content:space-between;font-size:14px;font-weight:600;margin-bottom:6px}
   .f em{font-style:normal;font-weight:400;color:var(--dim);font-size:13px}
-  .f input,.f select,.f textarea{width:100%;font:inherit;font-size:16px;color:var(--text);background:var(--bg);border:1px solid var(--line2);border-radius:8px;min-height:50px;padding:0 14px}
+  .f input,.f select,.f textarea{width:100%;font:inherit;font-size:16px;color:var(--text);background:#fbfcfe;border:1px solid var(--line2);border-radius:8px;min-height:50px;padding:0 14px}
   .f textarea{min-height:88px;padding:12px 14px;resize:vertical}
   .f select{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a1a1aa' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:18px}
-  .f select option,.f select optgroup{background:#17171a;color:#fff}
+  .f select option,.f select optgroup{background:#fff;color:var(--text)}
   .f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 3px rgba(47,127,232,.25)}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   fieldset{border:0;min-width:0}
@@ -95,9 +96,9 @@
   .f .pick input{width:20px;height:20px;min-height:0;padding:0;border:0;flex:none;accent-color:var(--blue)}
   .pick label:has(input:checked){border-color:var(--blue);background:var(--blue-soft)}
   .status{min-height:22px;margin-top:10px;font-size:15px;font-weight:600}
-  .status.ok{color:var(--green)} .status.err{color:#fca5a5}
+  .status.ok{color:var(--green)} .status.err{color:var(--red)}
   .card .foot{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
-  .card .foot a{color:#fff;font-weight:700;text-decoration:none}
+  .card .foot a{color:var(--blue);font-weight:700;text-decoration:none}
 
   /* Trust bar */
   .trust{border-bottom:1px solid var(--line);background:var(--bg2)}
@@ -117,16 +118,17 @@
   .group{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:18px}
   .group h3{font-size:20px}
   .group span{color:var(--dim);font-size:14px}
-  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:52px}
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:52px}
+  .services.three{grid-template-columns:repeat(3,1fr)}
   .services:last-child{margin-bottom:0}
-  .svc{display:flex;flex-direction:column;padding:26px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-decoration:none;transition:border-color .15s}
-  .svc:hover{border-color:var(--blue)}
+  .svc{display:flex;flex-direction:column;padding:26px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-decoration:none;transition:border-color .15s,box-shadow .15s,transform .15s}
+  .svc:hover{border-color:var(--blue);box-shadow:var(--shadow);transform:translateY(-2px)}
   .svc .ic{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--blue-soft);color:var(--blue);margin-bottom:16px}
   .svc .ic svg{width:22px;height:22px}
   .svc h4{font-size:18px;margin-bottom:6px}
   .svc p{font-size:15px;color:var(--muted);flex:1}
   .svc .more{margin-top:16px;font-size:15px;font-weight:600;color:var(--blue)}
-  .svc.urgent .ic{background:rgba(239,68,68,.12);color:var(--red)}
+  .svc.urgent .ic{background:rgba(220,38,38,.09);color:var(--red)}
   .svc.urgent .more{color:var(--red)}
 
   /* Reviews */
@@ -142,6 +144,28 @@
   .how b{display:block}
   .how span{color:var(--muted);font-size:15px}
 
+  .rev-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:34px}
+  .rev-head h2{font-size:clamp(30px,3.4vw,40px);font-weight:800;margin-top:10px}
+  .rev-head .score{margin:14px 0 0}
+  .rev-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .rev{display:flex;flex-direction:column;padding:26px;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:var(--shadow)}
+  .rev .stars{display:flex;gap:2px;color:var(--gold);margin-bottom:12px}
+  .rev .stars svg{width:18px;height:18px}
+  .rev blockquote{font-size:16px;color:var(--text);flex:1}
+  .rev cite{margin-top:16px;font-style:normal;font-weight:700;font-size:15px;color:var(--muted)}
+  .rev-note{margin-top:18px;font-size:14px;color:var(--dim)}
+
+  /* Core values */
+  .values{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .value{padding:26px;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:var(--shadow)}
+  .value .num{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--blue-soft);color:var(--blue);font-weight:800;font-size:16px;margin-bottom:14px}
+  .value h3{font-size:19px;margin-bottom:8px}
+  .value p{font-size:15px;color:var(--muted)}
+  .value.lead-card{background:var(--blue);border-color:var(--blue);color:#fff}
+  .value.lead-card h3{font-size:24px}
+  .value.lead-card p{color:rgba(255,255,255,.9)}
+
   /* Process */
   .process{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
   .process div{border-top:2px solid var(--line2);padding-top:22px}
@@ -149,16 +173,16 @@
   .process small{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
   .process h3{font-size:21px;margin-bottom:6px}
   .process p{color:var(--muted)}
-  .process a{color:#fff}
+  .process a{color:var(--blue)}
 
   /* Why */
   .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
   .split p{color:var(--muted);margin-bottom:16px}
-  .split p a{color:#fff;text-underline-offset:4px;text-decoration-color:var(--blue)}
+  .split p a{color:var(--text);text-underline-offset:4px;text-decoration-color:var(--blue)}
   .checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin-top:8px}
   .checks li{display:flex;gap:10px;font-weight:500}
   .checks svg{width:20px;height:20px;color:var(--green);flex:none;margin-top:4px}
-  .quote{padding:38px;border:1px solid var(--line2);border-radius:12px;background:var(--panel)}
+  .quote{padding:38px;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:var(--shadow)}
   .quote h3{font-size:24px;margin-bottom:12px}
   .quote p{margin-bottom:24px}
   .video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line2);background:#000}
@@ -193,9 +217,11 @@
   .cta h2{font-size:clamp(26px,3vw,34px);font-weight:800}
   .cta p{color:rgba(255,255,255,.9);margin-top:4px}
   .cta .btns{display:flex;flex-wrap:wrap;gap:10px}
-  .cta .btn-line{border-color:rgba(255,255,255,.6)}
+  .cta .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+  .cta .btn-line:hover{border-color:#fff}
+  .cta h2,.cta p{color:#fff}
   .info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .info > div{padding:26px;border:1px solid var(--line2);border-radius:12px;background:var(--panel)}
+  .info > div{padding:26px;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:var(--shadow)}
   .info h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
   .info .phone{display:block;font-size:26px;font-weight:800;text-decoration:none;margin-bottom:8px}
   .info ul{list-style:none}
@@ -206,14 +232,15 @@
   .info .em{display:block;margin-top:12px;color:var(--red);font-weight:600;font-size:15px}
 
   /* Footer */
-  footer{background:#000;padding:60px 0 26px;font-size:15px}
+  footer{background:#0f1b2d;color:#e8edf4;padding:60px 0 26px;font-size:15px;--muted:#a9b4c4;--dim:#8a96a8;--line:#22314a;--line2:#33445f}
+  footer .brand img{filter:brightness(0) invert(1)}
   .fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px}
   footer .brand img{height:70px}
   footer .blurb{color:var(--muted);margin:14px 0 18px;max-width:300px}
   footer h5{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
   footer ul{list-style:none}
   footer li{margin-bottom:8px}
-  footer a{color:#d4d4d8;text-decoration:none}
+  footer a{color:#d5dce6;text-decoration:none}
   footer a:hover{color:#fff;text-decoration:underline}
   .social{display:flex;gap:10px}
   .social a{width:40px;height:40px;border-radius:8px;border:1px solid var(--line2);display:grid;place-items:center}
@@ -228,7 +255,7 @@
   @media (max-width:1180px){ nav{display:none} }
   @media (max-width:980px){
     .hero .wrap,.review-box,.split{grid-template-columns:1fr}
-    .services{grid-template-columns:1fr 1fr}
+    .services,.services.three,.reviews,.values{grid-template-columns:1fr 1fr}
     .trust ul{grid-template-columns:repeat(3,1fr)}
     .fcols{grid-template-columns:1fr 1fr}
   }
@@ -238,21 +265,22 @@
     header .wrap{height:66px}
     .brand img{height:46px}
     .head-cta{display:none}
-    .hero{background:linear-gradient(rgba(11,11,12,.88),rgba(11,11,12,.95)),url("hero.jpg") center/cover}
+    .hero{background:linear-gradient(rgba(255,255,255,.9),rgba(255,255,255,.96)),url("hero.jpg") center/cover}
     .hero .wrap{padding-top:44px;padding-bottom:52px}
     .hero-copy{padding-top:0}
     .hero-facts{grid-template-columns:1fr 1fr}
     .hero-facts li:nth-child(2){border-right:0}
     .hero-facts li:nth-child(-n+2){border-bottom:1px solid var(--line2)}
     .hero .btns .btn{width:100%}
-    .services,.process,.checks,.info,.fcols,.two{grid-template-columns:1fr}
+    .services,.services.three,.process,.checks,.info,.fcols,.two,.reviews,.values{grid-template-columns:1fr}
+    .rev-actions,.rev-actions .btn{width:100%}
     .trust ul{grid-template-columns:1fr 1fr}
     .trust li{justify-content:flex-start}
     .card{padding:22px}
     .cta{padding:30px 22px}
     .cta .btns,.cta .btn{width:100%}
     .score .big{font-size:60px}
-    .mobile-bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px;background:var(--bg);border-top:1px solid var(--line2)}
+    .mobile-bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px;background:#fff;border-top:1px solid var(--line2);box-shadow:0 -4px 16px rgba(15,27,45,.08)}
     .mobile-bar .btn{min-height:50px;padding:0 10px}
   }
 </style>
@@ -293,6 +321,7 @@
       <ul>
         <li><a href="#services">Services</a></li>
         <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#values">Our Values</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#careers">Careers</a></li>
         <li><a href="#faq">FAQ</a></li>
@@ -357,7 +386,7 @@
               <option value="">Select a service</option>
               <optgroup label="Plumbing">
                 <option>Emergency Plumbing</option><option>Water Heaters</option><option>Water Heater Replacement</option><option>Tankless Water Heaters</option>
-                <option>Well Systems</option><option>Water Treatment for Public Systems</option><option>Water Treatment for Well Water</option><option>Backflow Testing</option><option>Bathroom Remodeling</option>
+                <option>Well Systems</option><option>Water Treatment for Public Systems</option><option>Water Treatment for Well Water</option><option>Backflow Testing</option>
               </optgroup>
               <optgroup label="Drain Cleaning">
                 <option>Drain Cleaning</option><option>Sewer Camera Inspections</option><option>Hydro Jetting</option>
@@ -388,6 +417,56 @@
     </div>
   </div>
 
+  <!-- REVIEWS -->
+  <section id="reviews" class="alt">
+    <div class="wrap">
+      <div class="rev-head">
+        <div>
+          <span class="label">Reviews</span>
+          <h2>Rated 5.0 by our customers</h2>
+          <div class="score">
+            <span class="big">5.0</span>
+            <span><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><small>368 Google reviews</small></span>
+          </div>
+        </div>
+        <div class="rev-actions">
+          <!-- Google's official "write a review" link for this business (works on phones and computers) -->
+          <a class="btn btn-blue" href="https://search.google.com/local/writereview?placeid=ChIJXbakSUe7yIkR-rNv067-s7U" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#star"/></svg>Leave a Google Review</a>
+          <a class="btn btn-line" href="https://www.google.com/maps?cid=13093088568521241594" target="_blank" rel="noopener">Read All Reviews</a>
+        </div>
+      </div>
+      <div class="reviews">
+        <figure class="rev"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><blockquote>&ldquo;THANK YOU to Brandon! Our water heater died tonight (Friday night), and Brandon was here within 25 minutes to install a new one! Beautiful job! Super guy! Highly recommend!&rdquo;</blockquote><cite>Lori H.</cite></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><blockquote>&ldquo;Lucas Hellenthal from Mike Leonard&rsquo;s Plumbing &amp; Drain Cleaning diagnosed the actual problem and had it corrected within 35 minutes. Totally professional and extremely knowledgeable. I will definitely call these folks again.&rdquo;</blockquote><cite>Bill S.</cite></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><blockquote>&ldquo;We&rsquo;ve called Mike Leonard&rsquo;s Plumbing &amp; Drain Cleaning for all our plumbing needs over the past 25 years. Today, Lance fixed our problem within 2 or 3 hours of our initial call. Thanks for always making our day better!&rdquo;</blockquote><cite>Carrie C.</cite></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><blockquote>&ldquo;I&rsquo;m VERY impressed! Technician was on time, extremely knowledgeable, had great communication, and fully explained EVERYTHING. Lucas was not only helpful but he was very professional and proud of this company.&rdquo;</blockquote><cite>Gayle B.</cite></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><blockquote>&ldquo;Fast, competent service. Sam was very polite and informative. Mike Leonard&rsquo;s Plumbing &amp; Drain Cleaning always comes through when you need them.&rdquo;</blockquote><cite>Ed U.</cite></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><blockquote>&ldquo;Brandon and his apprentice did a great job handling my latest plumbing issues! They explained the work clearly and worked thoroughly! A+.&rdquo;</blockquote><cite>Kurt B.</cite></figure>
+      </div>
+      <p class="rev-note">Leaving a review takes about a minute: tap "Leave a Google Review", choose your stars, and write a few words. Thank you for supporting a local business!</p>
+    </div>
+  </section>
+
+  <!-- CORE VALUES -->
+  <section id="values">
+    <div class="wrap">
+      <div class="intro">
+        <span class="label">Our Core Values</span>
+        <h2>What we stand for on every call</h2>
+        <p>These seven values guide how we treat our customers, our team, and our community.</p>
+      </div>
+      <div class="values">
+        <div class="value"><span class="num">1</span><h3>Un-Matched Service Excellence</h3><p>We aim to deliver service so exceptional that every customer walks away saying, &ldquo;Wow!&rdquo; Our goal is not just satisfaction, but a customer service experience so great that a review with 5 stars isn&rsquo;t enough to capture how we made them feel.</p></div>
+        <div class="value"><span class="num">2</span><h3>Service Over Sales</h3><p>We aim to be true service professionals. We prioritize helping our customers by solving problems and finding solutions over selling products. We do what&rsquo;s right for the customer, always.</p></div>
+        <div class="value"><span class="num">3</span><h3>Trust Built On Craftsmanship</h3><p>We stand behind our work with confidence, including our two-year parts and labor warranty. Our customers trust us because we do the job right the first time and take responsibility for our work.</p></div>
+        <div class="value"><span class="num">4</span><h3>Mutual Respect &amp; Accountability</h3><p>We treat customers, teammates, and our company with respect. We communicate clearly, set expectations, and hold ourselves accountable, not just to each other, but to the health and success of the business.</p></div>
+        <div class="value"><span class="num">5</span><h3>Professionalism &amp; Growth</h3><p>We are committed to being true professionals in how we show up every day and how we hone our tradecraft. We invest in our own personal training with a goal of continuous improvement and personal development to raise the standard of our work.</p></div>
+        <div class="value"><span class="num">6</span><h3>Honor the Legacy</h3><p>We carry forward a 30+ year reputation of trust and quality in our community. We take pride in our work and commit to training the next generation to uphold and exceed that standard.</p></div>
+        <div class="value"><span class="num">7</span><h3>Community &amp; Gratitude</h3><p>We live here. We work here. We serve here. We are proud to be part of this community, demonstrated by giving back, showing up, and building relationships beyond the job. Every service call is an opportunity to serve. We will approach our work with appreciation and pride in helping others when they need it most.</p></div>
+        <div class="value lead-card"><h3>Since 1992</h3><p>Family-owned and serving Hershey, Hummelstown, Palmyra and the Greater Harrisburg area for over 30 years.</p><div class="row" style="margin-top:16px"><a class="btn btn-white" href="#callback">Request a Call Back</a></div></div>
+      </div>
+    </div>
+  </section>
   <!-- SERVICES -->
   <section id="services">
     <div class="wrap">
@@ -397,7 +476,7 @@
         <p>From emergency repairs to water treatment, one trusted local team handles it all.</p>
       </div>
 
-      <div class="group"><h3>Plumbing</h3><span>9 services</span></div>
+      <div class="group"><h3>Plumbing</h3><span>8 services</span></div>
       <div class="services">
         <a class="svc urgent" href="emergency-plumbing-services.html">
           <span class="ic"><svg aria-hidden="true"><use href="#siren"/></svg></span>
@@ -447,16 +526,10 @@
           <p>Install, test and repair backflow assemblies as your water provider requires.</p>
           <span class="more">Learn more →</span>
         </a>
-            <a class="svc" href="#callback" data-service="Bathroom Remodeling">
-          <span class="ic"><svg aria-hidden="true"><use href="#bath"/></svg></span>
-          <h4>Bathroom Remodeling</h4>
-          <p>Tubs, toilets, vanities, showers, sinks and fixtures. No job too big or small.</p>
-          <span class="more">Request a quote →</span>
-        </a>
       </div>
 
       <div class="group"><h3>Drain Cleaning</h3><span>3 services</span></div>
-      <div class="services">
+      <div class="services three">
         <a class="svc" href="drain-cleaning.html">
           <span class="ic"><svg aria-hidden="true"><use href="#drain"/></svg></span>
           <h4>Drain Cleaning</h4>
@@ -478,31 +551,6 @@
       </div>
     </div>
   </section>
-
-  <!-- REVIEWS: one Google button -->
-  <section id="reviews" class="alt">
-    <div class="wrap review-box">
-      <div>
-        <span class="label">Reviews</span>
-        <h2 style="font-size:clamp(30px,3.4vw,40px);font-weight:800;margin-top:10px">Rated 5.0 by our customers</h2>
-        <div class="score">
-          <span class="big">5.0</span>
-          <span>
-            <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
-            <small>368 Google reviews</small>
-          </span>
-        </div>
-        <!-- Opens the "Write a review" box on Mike Leonard's Google listing -->
-        <a class="btn btn-white" href="https://www.google.com/search?q=Mike+Leonard%27s+Plumbing+%26+Drain+Cleaning+Hershey+PA#lrd=0x89c8bb4749a4b65d:0xb5b3feaed36fb3fa,3" target="_blank" rel="noopener"><svg aria-hidden="true" style="color:var(--gold)"><use href="#star"/></svg>Leave a Google Review</a>
-      </div>
-      <ol class="how">
-        <li><div><b>Tap "Leave a Google Review"</b><span>Google opens our review box in a new window.</span></div></li>
-        <li><div><b>Choose your stars</b><span>Sign in to Google if asked, then pick 1 to 5 stars.</span></div></li>
-        <li><div><b>Write a few words and post</b><span>That's it. Thank you for supporting a local business!</span></div></li>
-      </ol>
-    </div>
-  </section>
-
   <!-- HOW IT WORKS -->
   <section>
     <div class="wrap">
@@ -572,8 +620,7 @@
         <h2 style="font-size:clamp(30px,3.4vw,40px);font-weight:800;margin:10px 0 14px">Join our team</h2>
         <p>We're looking for plumbers and drain technicians who take pride in quality work. We hire and continually train our team to be knowledgeable service professionals.</p>
         <div class="row">
-          <!-- HIRING LINK: replace this URL with your job posting when you have one -->
-          <a class="btn btn-blue" href="https://www.facebook.com/116205995069353" target="_blank" rel="noopener">See Hiring Posts</a>
+          <a class="btn btn-blue" href="https://hire.teamlmi.com/jobs/plumber-60d9318d/" target="_blank" rel="noopener">View Plumber Job &amp; Apply</a>
           <a class="btn btn-line" href="tel:+17175334499"><svg aria-hidden="true"><use href="#phone"/></svg>Call About Openings</a>
         </div>
       </div>
@@ -581,6 +628,7 @@
         <li><svg aria-hidden="true"><use href="#shield"/></svg><div><b>Family-owned since 1992</b><span>A stable local company with deep community roots.</span></div></li>
         <li><svg aria-hidden="true"><use href="#award"/></svg><div><b>Ongoing training</b><span>We keep investing in our team's skills.</span></div></li>
         <li><svg aria-hidden="true"><use href="#check"/></svg><div><b>Service, not sales</b><span>Focus on doing the job right.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#star"/></svg><div><b>Values you can believe in</b><span>Our team lives by seven <a href="#values" style="color:var(--blue)">core values</a>, from service excellence to honoring the legacy.</span></div></li>
       </ul>
     </div>
   </section>
